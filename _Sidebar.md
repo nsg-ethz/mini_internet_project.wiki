@@ -1,53 +1,32 @@
-- Getting Started
+- [Home](home.md)
+- [Prerequisite](prerequisite.md)
 
-  - [Introduction](/)
-  - [Usages](usages.md)
-  - Installation
-    - [Atom](installation.md)
-    - [VS Code](vscode-installation.md)
 
-- Writing Markdown
+- Configure the mini-Internet
 
-  - [Markdown Basics](markdown-basics.md)
-  - [Math Typesetting](math.md)
-  - [Diagrams](diagrams.md)
-  - [TOC](toc.md)
-  - [File Imports](file-imports.md)
-  - [Code Chunk](code-chunk.md)
-  - [Presentation](presentation.md)
-  - [Pandoc](pandoc.md)
+  - [General configuration](general_configuration.md)
+  - [Layer 2: local networks topology](layer2_configuration.md)
+  - [Layer 3: internal topology](layer3_configuration.md)
+  - [AS level topology](AS_level.md)
 
-- Document Export
+- Operate the mini-Internet
+  - Start
+    - Build the mini-Internet (build.md)
+    - Open ports (open_ports.md)
+    - Enable port forwarding (port_forwarding.md)
+    - Enable RPKI (enable_rpki.md)
+    - Enable MPLS (enable_mpls.md)
+    - Enable Multicast (enable_multicast.md)
+  - [Stop](stop.md)
 
-  - [HTML](html.md)
-  - [Puppeteer](puppeteer.md)
-  - [PDF](pdf.md)
-  - [eBook](ebook.md)
-  - [Prince (PDF)](prince.md)
-  - Pandoc
-    - [PDF](pandoc-pdf.md)
-    - [Word](pandoc-word.md)
-    - [RTF](pandoc-rtf.md)
-    - [Beamer](pandoc-beamer.md)
-    - [Custom](pandoc-custom.md)
-    - [Bibliographies and Citations](pandoc-bibliographies-and-citations.md)
-  - [Markdown (GFM)](markdown.md)
+- Use the mini-Internet
+  - [Student access](student_access.md)
+  - [Instructor access](instructor_access.md)
+  - [Student access with VPN](access_VPN.md)
 
-- Customization & Extension
-
-  - [Customize CSS](customize-css.md)
-  - [Extend Markdown Parser](extend-parser.md)
-  - [Image Helper](image-helper.md)
-  - [For Developer](developer.md)
-
-- Credits
-  - [Backers](backers.md)
-  - [Thanks](thanks.md)
-- [Extra](extra.md)
-- [FAQ](faq.md)
-- Changelog
-  - Atom
-    - [Newest](newest.md)
-    - [History](history.md)
-  - [VS Code](https://github.com/shd101wyy/vscode-markdown-preview-enhanced/releases)
-- [License](LICENSE.md)
+- Additional tools and feature
+  - [Save devices configuration](save_configuration.md)
+  - [Restart a container](restart_container.md)
+  - [Matrix GIF maker](matrix_gif.md)
+  - [Slack integration](slack_integration.md)
+  - [Make Hijacks](make_hijacks.md)
