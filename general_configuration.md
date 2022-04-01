@@ -25,9 +25,8 @@ The next columns allow to change the L2 and L3 topologies according to the AS.
 More precisely, the fourth and fifth columns indicate the configuration files to use to build the L3 topology. For instance for AS 3 we use the L3 topology defined in the files `router_config_full.txt` and `internal_links_config.txt`. 
 The next columns indicate the configuration files to use to build the L2 topologies. For instance for AS 3 we use the L2 topology defined in the files `layer2_switches_config.txt`, `layer2_hosts_config.txt` and `layer2_links_config.txt`.
 
-```
-**AS-number**   Type Auto-config    L3 Routers parameters   L3 Internal topology    L2 Switches parameters  L2 Hosts parameters L2 Local Network topology
-```
+| AS number | Type | Auto-config | L3 Routers parameters | L3 Internal topology | L2 Switches parameters | L2 Hosts parameters | L2 Local Network topology |
+
 ```
 1   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 2   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
