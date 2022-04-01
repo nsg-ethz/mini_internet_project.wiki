@@ -11,12 +11,12 @@
 
 - Operate the mini-Internet
   - Start
-    - Build the mini-Internet (build.md)
-    - Open ports (open_ports.md)
-    - Enable port forwarding (port_forwarding.md)
-    - Enable RPKI (enable_rpki.md)
-    - Enable MPLS (enable_mpls.md)
-    - Enable Multicast (enable_multicast.md)
+    - [Build the mini-Internet](build.md)
+    - [Open ports](open_ports.md)
+    - [Enable port forwarding](port_forwarding.md)
+    - [Enable RPKI](enable_rpki.md)
+    - [Enable MPLS](enable_mpls.md)
+    - [Enable Multicast](enable_multicast.md)
   - [Stop](stop.md)
 
 - Use the mini-Internet
