@@ -27,22 +27,24 @@ The next columns indicate the configuration files to use to build the L2 topolog
 
 | AS number | Type | Auto-config | L3 Routers parameters | L3 Internal topology | L2 Switches parameters | L2 Hosts parameters | L2 Local Network topology |
 |:----------|:-----|:------------------|:------------------------|:-----------------------|:-------------------------|:----------------------|:----------------------------|
-|     1     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     2     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     11     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     12     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     5     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     6     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     15     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     16     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     3     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     4     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     13     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     14     |  AS  |      Config       |  l3_router.txt  |     l3_links.txt     |     l2_switches.txt     |l2_hosts.txt|l2_topology.txt         | 
-|     80     |  IXP  |      Config       |  N/A  |    N/A    |    N/A     |    N/A    |   N/A   | 
-|     81     |  IXP  |      Config       |  N/A  |    N/A    |    N/A     |    N/A    |   N/A   | 
-|     82     |  IXP  |      Config       |  N/A  |    N/A    |    N/A     |    N/A    |   N/A   | 
 
+```
+1   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+2   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+11   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+12   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+5   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+6   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+15   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+16   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+3   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+4   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+13   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+14   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+80  IXP Config  N/A N/A N/A N/A N/A
+81  IXP Config  N/A N/A N/A N/A N/A
+82  IXP Config  N/A N/A N/A N/A N/A
+```
 
 ## Examples
 
