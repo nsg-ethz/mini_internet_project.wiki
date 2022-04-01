@@ -10,24 +10,23 @@ config/
 └── AS_config.txt                [per-AS topology & config]
     ├── router_config.txt                    [L3 internal topology]
     ├── internal_links_config.txt            [L3 internal topology]
-    ├── layer2_switches_config.txt             ^
+    ├── layer2_switches_config.txt           ^
     ├── layer2_hosts_config.txt              |   [L2 topology]
-    └── layer2_links_config.txt           v   
+    └── layer2_links_config.txt              v   
 ```
+
+## Examples
+
+We provide multiple sample topologies (see [examples/config_2020](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2020), [examples/config_2019](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2019) and [examples/config_l2](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_l2)). Of course, you can also define your own topology using the configuration files. We explain how to do that in the following section and pages.
+
 
 ## `AS_config.txt` file
 
 The `AS_config.txt` is the main configuration file.
-It lists all the ASes and IXPs in the mini-Internet. The table below describes each column and show an example configuration.
-"Config" in the third column indicates whether the components (hosts, switches and routers) in the corresponding AS should pre-configured, otherwise write "NoConfig". In the topologies we provide, all the ASes are pre-configured by default.
-
-The next columns allow to change the L2 and L3 topologies according to the AS.
-More precisely, the fourth and fifth columns indicate the configuration files to use to build the L3 topology. For instance for AS 3 we use the L3 topology defined in the files `router_config_full.txt` and `internal_links_config.txt`. 
-The next columns indicate the configuration files to use to build the L2 topologies. For instance for AS 3 we use the L2 topology defined in the files `layer2_switches_config.txt`, `layer2_hosts_config.txt` and `layer2_links_config.txt`.
-
-
+It lists all the ASes and IXPs in the mini-Internet as well as the configuration files to use for every AS.
+The following table shows an example of this configuration file. 
 ```
-C1  C2    C3         C3             C4              C5              C6              C7
+C1  C2    C3         C4             C5              C6              C7              C8
 ------------------------------------------------------------------------------------------------
 1   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 2   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
@@ -39,15 +38,24 @@ C1  C2    C3         C3             C4              C5              C6          
 16   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 3   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 4   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-13   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-14   AS  Config  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+13   AS  NoConfig  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+14   AS  NoConfig  l3_router.txt   l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 80  IXP Config  N/A N/A N/A N/A N/A
 81  IXP Config  N/A N/A N/A N/A N/A
 82  IXP Config  N/A N/A N/A N/A N/A
 ```
 
+Below is the description of each column.
+```
+C1: As number.
+C2: Type of the network (either AS or IXP).
+C3: "Config" means the network will be automatically configured (VLANs, OSPF, BGP, ...) whereas "NoConfig" means the network comes not configured. Note: an IXP must be configured by default.
+C4: Name of the configuration file that lists the layer 3 routers within the AS and their parameters.
+C5: Name of the configuration file that describes the layer 3 internal topology.
+C6: Name of the configuration file that lists the layer 2 switches and their parameters.
+C7: Name of the configuration file that lists the hosts within the layer 2 network with their parameters.
+C8: Name of the configuration file that describes the layer 2 topology
 ```
 
-## Examples
+In this example, the platform will build a mini-Internet comprising 12 ASes and 3 IXPs. Every AS comes preconfigured but AS 13 and 14.
 
-In addition, we also provide multiple sample topologies (see [examples/config_2020](examples/config_2020), [examples/config_2019](examples/config_2019) and [examples/config_l2](examples/config_l2)). Of course, you can also define your own topology using the configuration files.
