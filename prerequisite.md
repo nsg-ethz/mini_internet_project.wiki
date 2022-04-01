@@ -39,4 +39,4 @@ sudo apt-get install openvpn
 
 #### Install OpenSSL
 
-You must have OpenSSL installed with `SECLEVEL`<=2 (that should be the case by default).
+You must have OpenSSL installed with `SECLEVEL`<=2. It should be the case by default.
