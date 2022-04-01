@@ -17,6 +17,7 @@
     - [Enable RPKI](enable_rpki)
     - [Enable MPLS](enable_mpls)
     - [Enable Multicast](enable_multicast)
+    - [Reserved IP prefix]
   - [Stop](stop)
 
 - Use the mini-Internet
