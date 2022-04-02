@@ -20,7 +20,7 @@ config/
 We provide multiple sample topologies (see [examples/config_2020](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2020), [examples/config_2019](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2019) and [examples/config_l2](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_l2)). Of course, you can also define your own topology using the configuration files. We explain how to do that in the following section and pages.
 
 
-## [`AS_config.txt` file](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/AS_config.txt)
+## [`AS_config.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/AS_config.txt)
 
 The `AS_config.txt` is the main configuration file.
 It lists all the ASes and IXPs in the mini-Internet as well as the configuration files to use for every AS.
