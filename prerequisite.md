@@ -1,7 +1,7 @@
 ## Prerequisite
 
 We run our mini-Internet on a server with Ubuntu 20.04 and the linux kernel 5.4.0.
-To build the mini-Internet, you need to install the following software on the server which hosts the mini-Internet.
+To build the mini-Internet, you need to install the following software on the server that hosts the mini-Internet.
 
 :information_source:  We allocate two cores to the docker containers, thus the server hosting the mini-Internet needs at least two cores.
 If you want to try it out with one core, you will have to update the [`container_setup.sh`](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/setup/container_setup.sh) script and allocate one core only to every docker container.
