@@ -5,6 +5,9 @@ You can do this through three configuration files that describe these layer-2 ne
 These configuration files are applied on one or more ASes, according to the `AS_config.txt` file.
 In the following, we explain each configuration file and give an example.
 
+:information_source: In case you do not want to have a layer-2 network in your mini-Internet, 
+just make the following configuration files empty.
+
 ## [`l2_switches.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_switches.txt)
 
 This file lists the switches in the layer-2 networks included in an AS.
@@ -71,10 +74,31 @@ C7: The VLANs to which the host belong to.
 :information_source: Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
 In the example above, there are three VPNs (`vpn_1`, `vpn_2` and `vpn_3`), all in `DCN`.
 
-## [`l2_hosts.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_hosts.txt)
-
 ## [`l2_topology.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_topology.txt)
 
+This file describes the layer-2 topologies. Each line corresponds to a link between two switches.  
+The following table shows an example of this configuration file.
 
-layer2_links_config.txt: This file indicates how the l2 switches are interconnected. For instance by default ETHZ is connected to CERN and EPFL, etc. The last two columns indicate the throughput and the delay of the link, respectively. The first and third columns indicate the name of the L2 network in which the switches in the second and fourth columns are, respectively. The L2 names should be identical since it is not possible to connect two switches that are in two different L2 network.
+
+```
+C1    C2    C3   C4     C5     C6
+------------------------------------------
+DCN   S1   DCN   S2   10000   1000
+DCN   S1   DCN   S3   10000   1000
+DCN   S2   DCN   S3   10000   1000
+```
+
+Below is the description of each column.
+
+```
+C1: Name of the Data Center where the first switch of the link is located.
+C2: The name of the first switch of the link.
+C3: Name of the Data Center where the second switch of the link is located.
+C4: The name of the second switch of the link.
+C5: The throughput of the link between the host and the switch.
+C6: The delay of the link between the host and the switch.
+```
+
+:information_source: The names of the layer-2 network should be identical for the two swotches
+since it is not possible to connect two switches that are in two different L2 network.
 
