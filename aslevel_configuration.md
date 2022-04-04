@@ -20,7 +20,7 @@ We provide different sizes of the topology, thus you can easily generate a 12-AS
 in the source code to change the size).
 
 If you want to use your own AS-level topology that exhibits a different pattern than the one we use, 
-you will have to build those configurations files yourself (either manually or using a script that you must write). 
+you will have to build those configuration files, either manually or using a script that you must write. 
 
 ## [`aslevel_links.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/aslevel_links.txt)
 
