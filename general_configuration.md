@@ -6,13 +6,14 @@ They are organized as follow:
 
 ```
 config/
-├── external_links_config.txt    [inter-AS links and policies] 
+├── aslevel_links.txt            [inter-AS links and policies] 
+├── aslevel_links_students.txt   [inter-AS links for students] 
 └── AS_config.txt                [per-AS topology & config]
-    ├── router_config.txt                    [L3 internal topology]
-    ├── internal_links_config.txt            [L3 internal topology]
-    ├── layer2_switches_config.txt           ^
-    ├── layer2_hosts_config.txt              |   [L2 topology]
-    └── layer2_links_config.txt              v   
+    ├── l3_router.txt            [L3 internal topology]
+    ├── l3_links.txt             [L3 internal topology]
+    ├── l2_switches.txt           ^
+    ├── l2_hosts.txt              |   [L2 topology]
+    └── l2_topology.txt           v   
 ```
 
 ## Examples
