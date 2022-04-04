@@ -19,6 +19,8 @@ The pattern of the AS-level topology is however hard coded in this script (diffe
 We provide different sizes of the topology, thus you can easily generate a 12-ASes topology or 70-ASes topology (use the `NB_ASES` variable
 in the source code to change the size).
 
+:warning: the names of the routers are also hard coded in the script. Thus if you use another layer-3 topology, you will need to update this script.
+
 If you want to use your own AS-level topology that exhibits a different pattern than the one we use, 
 you will have to build those configuration files, either manually or using a script that you must write. 
 
@@ -85,10 +87,47 @@ C7: The throughput of the link.
 C8: The delay of the link.
 C9: Two possible cases:
     - When its an AS-to-AS link: IP prefix to use for the eBGP sessions.
-    - When its an AS-to-IXP link: which participants of the AS should peer with.
+    - When its an AS-to-IXP link: with which participants of the IXP the AS should peer with.
 ```
 
 To illustrate, the second line indicates that `ZURI` in AS1 is connected to `BASE` in AS3, and AS1 is the provider of AS3.
 
 To reduce the server load, an IXP AS contains only one router. Therefore, C5 is `None` when there is an IXP.
-C9 is used to autoconfigure the different networks and have network-wide connectivity when using the `Config` in the `AS_config.txt` configuration file. 
+C9 is used to autoconfigure the different networks and have network-wide connectivity when using the `Config` flag in the `AS_config.txt` configuration file. 
+
+## [`aslevel_links_students.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/aslevel_links_students.txt)
+
+We show and explain the content of the `aslevel_links_students.txt` configuration file for a 12-ASes topology and when generated using our `generate_configuration.py` script.
+Below is a snippet of this configuration file.
+
+```
+C1   C2      C3       C4     C5      C6             C8
+1	ZURI	Peer	  12	ZURI	Peer	    179.0.1.1/24
+12	ZURI	Peer	  1	    ZURI	Peer	    179.0.1.2/24
+1	ZURI	Customer  3	    BASE	Provider	179.0.2.1/24
+3	BASE	Provider  1	    ZURI	Customer	179.0.2.2/24
+1	ZURI	Customer  4	    MUNI	Provider	179.0.3.1/24
+4	MUNI	Provider  1	    ZURI	Customer	179.0.3.2/24
+1	ZURI	Peer	  80	None	Peer	    180.80.0.1/24
+80	None	Peer	  1	    ZURI	Peer	    180.80.0.80/24
+1	BASE	Peer	  81	None	Peer	    180.81.0.1/24
+81	None	Peer	  1	    BASE	Peer	    180.81.0.81/24
+1	ZURI	Peer	  2	    ZURI	Peer	    179.0.4.1/24
+2	ZURI	Peer	  1	    ZURI	Peer	    179.0.4.2/24
+2	ZURI	Customer  4	    BASE	Provider	179.0.5.1/24
+```
+
+```
+C1: AS number of the AS on one end of the link.
+C2: Router within the AS in C1 that is connected to the other AS.
+C3: With which type of business relationship the AS in C1 is connected to the neighboring AS in C4. For instance, the second line indicates that AS1 is a provider of AS4, and AS4 a customer of AS1.
+C4: Same as C1 but for the other end of the link.
+C5: Same as C2 but for the other end of the link.
+C6: Same as C3 but for the other end of the link.
+C8: IP address that is printed on the mini-Internet website to tell students which IP address they should use.
+```
+
+The content of this file is used to print on the mini-Internet website the AS connections.
+In case you want to let the students agree on which IP address to use for the eBGP sessions, you can replace in C8 the last byte of the IP address by `X`, e.g. `179.0.1.X/24`. 
+
+> You can modify the content of this file at runtime: the website will automatically print the new AS connections.
