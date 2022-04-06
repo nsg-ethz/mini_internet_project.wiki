@@ -42,5 +42,5 @@ we start at port 10000 and iterate over all the groups and VPN servers. We just 
 
 When the mini-Internet starts, it runs two webservers: the main one and one for krill.
 However, we use a proxy container to access these two servers from outside.
-The port `443` (resp. 80) is used to direct HTTPS (resp. HTTP) traffic to the main webserver wheres
+The port `443` (resp. `80`) is used to direct HTTPS (resp. HTTP) traffic to the main webserver wheres
 port `3080` is used to direct HTTP or HTTPS traffic to the krill webserver.
