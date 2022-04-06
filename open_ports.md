@@ -1,6 +1,6 @@
 # Open ports
 
-In this section we will list all the ports that the mini-Internet uses for various purposes.
+In this section we list all the ports that the mini-Internet uses for various purposes.
 We also explain how to use these ports with the platform.
 
 More generally, we recommend that use a firewall such as `ufw` and close all ports but the one 
