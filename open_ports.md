@@ -7,19 +7,19 @@ used by SSH and the ones used for the mini-Internet.
 
 Here is short summary of what you have to do.
 
-Open the follow ports:
+Open the following ports:
 ```
 2000+: for the SSH port forwarding.
 10000+: for the VPN servers.
 443: for the web server access with HTTPS.
 80: for the web server access with HTTP.
-3000: for krill.
+3000: for the krill webserver.
 ```
 
 Close the following ports:
 ```
-3080: used to access the krill webserver without using the proxy.
-8080: used to access the main webserver without using the proxy.
+3080: used to access the krill webserver locally with HTTP.
+8080: used to access the main webserver locally with HTTP.
 all the other unecessary ports.
 ```
 
