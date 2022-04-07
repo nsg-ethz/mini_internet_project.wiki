@@ -5,13 +5,22 @@ In this section we list all the ports that the mini-Internet uses for various pu
 More generally, we recommend to use a firewall such as `ufw` and close all ports but the one 
 used by SSH and the ones used for the mini-Internet.
 
-In a nutshell:
+Here is short summary of what you have to do.
+
+Open the follow ports:
 ```
 2000+: for the SSH port forwarding.
 10000+: for the VPN servers.
 443: for the web server access with HTTPS.
 80: for the web server access with HTTP.
-3080: for krill.
+3000: for krill.
+```
+
+Close the following ports:
+```
+3080: used to access the krill webserver without using the proxy.
+8080: used to access the main webserver without using the proxy.
+all the other unecessary ports.
 ```
 
 ## Ports for SSH access
@@ -42,5 +51,5 @@ we start at port 10000 and iterate over all the groups and VPN servers. We just 
 
 When the mini-Internet starts, it runs two webservers: the main one and one for krill.
 However, we use a proxy container to access these two servers from outside.
-The port `443` (resp. `80`) is used to direct HTTPS (resp. HTTP) traffic to the main webserver wheres
-port `3080` is used to direct HTTP or HTTPS traffic to the krill webserver.
+The proxy listens on ports `443` (resp. `80`) for HTTPS (resp.) HTTP) connections, that it then forwards to the main webserver using port `8080` and HTTP.
+The proxy also listens on port `3000` for HTTPS connections that it then forwards to the krill webserver using port `3080` and HTTP.
