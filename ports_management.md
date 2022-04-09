@@ -1,4 +1,4 @@
-# Open ports
+# Ports management
 
 In this section we list all the ports that the mini-Internet uses for various purposes.
 
