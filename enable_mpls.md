@@ -10,6 +10,6 @@ You must turn on the LDP daemon in the FRR routers by replacing, in the `config/
 ## Give full privilege to the containers running a router
 
 To enable MPLS on the interfaces of the routers, the containers hosting the routers must start with the `--priviliged` option.
-To do that, you need to file `setup/container_setup.sh` script. 
+You need to update the `setup/container_setup.sh` script to do that. 
 
-:warning: To prevent security issues, you should avoid using `--privileged` and give access to the container using bash (with the linux option in the `l3_routers.txt` configuration file).
+:warning: You should avoid using `--privileged` and give access to the container using bash (with the `linux` option in the `l3_routers.txt` configuration file) to prevent security issues.
