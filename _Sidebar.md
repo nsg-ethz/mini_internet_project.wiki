@@ -12,7 +12,7 @@
 - Operate the mini-Internet
   - Start
     - [Build the mini-Internet](build)
-    - [Open ports](open_ports)
+    - [Ports Management](ports_management)
     - [Enable port forwarding](port_forwarding)
     - [Enable RPKI](enable_rpki)
     - [Enable MPLS](enable_mpls)
