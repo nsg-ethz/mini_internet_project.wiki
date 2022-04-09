@@ -4,8 +4,8 @@ We list the parameters to modify so that the routers support MPLS within the min
 
 ## Turn on LDP on the FRR routers
 
-You must turn on the LDP daemon in the FRR routers by replacing, in the `config/daemons` configuration file,
-`ldpd=no` with `ldpd=yes`.
+You must turn on the LDP daemon in the FRR routers by replacing
+`ldpd=no` with `ldpd=yes` in the `config/daemons` configuration file.
 
 ## Give full privilege to the containers running a router
 
