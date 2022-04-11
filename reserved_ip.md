@@ -19,4 +19,5 @@ With the default parameters, you should thus not have AS179, AS180, AS198, AS157
 
 The scheme used to allocate the prefixes within the mini-Internet comes from the `config/subnet_config.sh` script.
 You can edit this script to change how the prefixes are allocated within the mini-Internet.
+
 :warning: This has not been tested and some features might not work anymore if you change the prefix allocation scheme. 
