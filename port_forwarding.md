@@ -5,12 +5,25 @@ and from a proxy container students can only access the devices that are within 
 
 The access to the proxy container (from the real Internet) is made possible by installing SSH tunnels
 that forward SSH connections to the corresponding proxy container based on the port number used.
+We now explain how to setup the port forwarding.
 
+First of all, make sure the following options are set to true in `/etc/sshd_config` on your host server:
 
-The script `utils/ssh/port_fowarding.sh` configures all those tunnels automatically
+```
+GatewayPorts yes
+PasswordAuthentication yes
+AllowTcpForwarding yes
+```
+
+Then restart the ssh service: 
+
+```
+sudo service ssh restart
+```
+
+Finally, you must use the script `utils/ssh/port_fowarding.sh` that configures all the SSH tunnels automatically
 based on the configuration files. It also opens the corresponding ports using `ufw`.
-
-In a nutshell, just run the following command from the `platform` directory to enable SSH access:
+You can run this script with following command from the `platform` directory:
 
 ```
 sudo ./utils/ssh/port_forwarding.sh
