@@ -18,7 +18,7 @@
     - [Enable MPLS](enable_mpls)
     - [Enable Multicast](enable_multicast)
     - [Reserved IP prefix](reserved_ip)
-  - [Stop](stop)
+  - [Delete](delete.md)
 
 - Use the mini-Internet
   - [Student access](student_access)
