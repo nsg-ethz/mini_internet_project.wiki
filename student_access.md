@@ -3,7 +3,7 @@
 Student access ensures isolation: a student can only access the virtual devices that are in its AS and not the others.
 We use one SSH proxy container for every AS to ensure isolation.
 More precisely, students must first access the proxy container from where they can directly go to any device (router, host, ...) belonging to their AS.
-The SSH proxy container is accessible via SSH, using port forwarding (see [port_forwarding](port_forwarding.md) to enable the port forwarding).
+The SSH proxy container is accessible via SSH, using port forwarding (see [port_forwarding](port_forwarding) to enable the port forwarding).
 
 Once the port forwarding is configured, students can connect to their ssh proxy container using the following command:
 
