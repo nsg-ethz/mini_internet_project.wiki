@@ -7,10 +7,10 @@ The access to the proxy container (from the real Internet) is made possible by i
 that forward SSH connections to the corresponding proxy container based on the port number used.
 
 
-The script `utils/ssh/port_fowarding.sh` configure all those tunnels automatically
+The script `utils/ssh/port_fowarding.sh` configures all those tunnels automatically
 based on the configuration files. It also opens the corresponding ports using `ufw`.
 
-In a nutshell, just run the following command to enable SSH access:
+In a nutshell, just run the following command from the `platform` directory to enable SSH access:
 
 ```
 sudo ./utils/ssh/port_forwarding.sh

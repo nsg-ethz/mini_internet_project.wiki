@@ -2,8 +2,8 @@
 
 The mini-Internet allocates a `/8` prefix for every AS using the following scheme: AS X receives prefix `X.0.0.0/8`.
 However, aside from the ASes' prefixes, the mini-Internet uses other prefixes for various purposes.
-Below we list all the subnets that are used within the mini-Internet. This helps avoiding conflict such as 
-allocating a prefix to a group that is used already in the mini-Internet.
+Below we list all the subnets that are used within the mini-Internet (except the ones allocated to every AS). This helps avoiding conflict such as 
+allocating a prefix to a group while it is used already in the mini-Internet.
 
 ```
 179.0.0.0/8: reserved for the eBGP sessions between normal ASes.

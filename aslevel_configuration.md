@@ -19,7 +19,7 @@ The pattern of the AS-level topology is however hard coded in this script (diffe
 We provide different sizes of the topology, thus you can easily generate a 12-ASes topology or 70-ASes topology (use the `NB_ASES` variable
 in the source code to change the size).
 
-:warning: the names of the routers are also hard coded in the script. Thus if you use another layer-3 topology, you will need to update this script.
+:warning: The names of the routers are also hard coded in the script. Thus if you use another layer-3 topology, you will need to update this script.
 
 If you want to use your own AS-level topology that exhibits a different pattern than the one we use, 
 you will have to build those configuration files, either manually or using a script that you must write. 
@@ -116,6 +116,8 @@ C1   C2      C3       C4     C5      C6             C8
 2   ZURI    Peer      1     ZURI    Peer        179.0.4.2/24
 2   ZURI    Customer  4     BASE    Provider    179.0.5.1/24
 ```
+
+Below is the description of each column.
 
 ```
 C1: AS number of the AS on one end of the link.

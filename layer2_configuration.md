@@ -99,6 +99,6 @@ C5: The throughput of the link between the host and the switch.
 C6: The delay of the link between the host and the switch.
 ```
 
-:information_source: The names of the layer-2 network should be identical for the two swotches
+:information_source: The names of the layer-2 network should be identical for the two switches
 since it is not possible to connect two switches that are in two different L2 network.
 

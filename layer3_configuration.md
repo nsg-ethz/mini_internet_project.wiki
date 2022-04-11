@@ -56,7 +56,7 @@ This is used to answer questions that require the linux commands (such as config
 
 ## [`l3_links.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_hosts.txt)
 
-This file all the links in the layer-3 topology.
+This file lists all the links in the layer-3 topology.
 The following table shows an example of this configuration file. 
 
 ```
