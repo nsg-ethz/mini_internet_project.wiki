@@ -23,7 +23,7 @@
 - Use the mini-Internet
   - [Student access](student_access)
   - [Instructor access](instructor_access)
-  - [Student access with VPN](access_VPN)
+  - [Student access with VPN](student_access_vpn)
 
 - Additional tools and feature
   - [Save devices configuration](save_configuration)
