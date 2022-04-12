@@ -25,6 +25,16 @@
   - [Instructor access](instructor_access)
   - [Student access with VPN](student_access_vpn)
 
+- Built-it services
+  - [Website](website)
+  - [Matrix] (matrix)
+  - [Looking glass](looking_glass)
+  - [BGP policy analyzer](policy_analyzer)
+  - [Measurement container](measurement_container)
+  - [DNS](dns)
+  - [krill](krill)
+  
+
 - Additional tools and feature
   - [Save devices configuration](save_configuration)
   - [Restart a container](restart_container)
