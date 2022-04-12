@@ -16,7 +16,7 @@ The source and destination hosts used for the ping can be configured in the [`l3
 By default, the matrix does not run. This is the default behavior because the matrix requires sending regular pings which might 
 increase the load on the server.
 
-The pings used by the matrix are sent from a `MATRIX` container that is connected to every AS. the `l3_routers.txt` configuration file indicates
+The pings used by the matrix are sent from a `MATRIX` container that is connected to every AS. the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file indicates
 to which router in every group this container is connected to.
 Only the instructor can access the MATRIX container, from the server with:
 
@@ -24,12 +24,12 @@ Only the instructor can access the MATRIX container, from the server with:
 docker exec -it MATRIX bash
 ```
 
-To start the ping and turn on the matrix, just run the following script (we recommend to run it from a tmux session so that it never stops):
+To start the ping and turn on the matrix, just run the following script (we recommend to run it from a `tmux` session so that it never stops):
 
 ```
 cd /home
 python ping.py
 ```
 
-The resulting connectivity file (`/home/connectivity.txt`) is thus processes by the `WEB` container to print the connectivity matrix.
+The resulting connectivity file (`/home/connectivity.txt`) is thus processed by the `WEB` container to print the connectivity matrix.
 
