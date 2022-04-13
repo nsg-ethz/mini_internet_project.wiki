@@ -30,7 +30,7 @@
   - [Matrix](matrix)
   - [Looking glass](looking_glass)
   - [BGP policy analyzer](policy_analyzer)
-  - [Measurement container](measurement_container)
+  - [Active probing](active_probing)
   - [DNS](dns)
   - [krill](krill)
   
