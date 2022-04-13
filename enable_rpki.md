@@ -30,7 +30,7 @@ The CA comes preconfigured, there is nothing else do that but updating the `l3_r
 
 RPKI Validators are needed to fetch Route Origin Authorizations (ROAs) from the publication server and verify their signatures.
 As the CA, the validators can run in the hosts of the mini-Internet. This is configurable in the `l3_routers.txt` configuration file, 
-buy using the keyword `routinator` for the value in C3 before the colon. 
+using the keyword `routinator` for the value in C3 before the colon. 
 
 In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `LUGA`.
 As for the CA, everything comes preconfigured: the validator listens on port 3323 for new connections with the routers.
