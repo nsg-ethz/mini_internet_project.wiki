@@ -37,7 +37,7 @@
 
 - Additional tools and features
   - [Save devices configuration](save_configuration)
-  - [Auto configuration at runtime](autoconfiguration.md)
+  - [Auto configuration at runtime](autoconfiguration)
   - [Restart a container](restart_container)
   - [Keep track of the configurations](history)
   - [Slack integration](slack_integration)
