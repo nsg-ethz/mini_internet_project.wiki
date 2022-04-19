@@ -14,6 +14,8 @@ allocating a prefix to a group while it is used already in the mini-Internet.
 ```
 
 With the default parameters, you should thus not have AS179, AS180, AS198, AS157 and AS158 in the topology.
+Aside from that, do not use AS99 as port 99 is used for [active probing](active_probing).
+
 
 ## Modifying the reserved prefixes
 
