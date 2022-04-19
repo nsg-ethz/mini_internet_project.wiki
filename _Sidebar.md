@@ -35,9 +35,9 @@
   - [krill](krill)
   
 
-- Additional tools and feature
+- Additional tools and features
   - [Save devices configuration](save_configuration)
   - [Restart a container](restart_container)
-  - [Matrix GIF maker](matrix_gif)
+  - [Keep track of the configurations](history)
   - [Slack integration](slack_integration)
   - [Make Hijacks](make_hijacks)
