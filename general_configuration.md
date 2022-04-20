@@ -16,10 +16,6 @@ config/
     └── l2_links.txt              v   
 ```
 
-## Examples
-
-We provide multiple sample topologies (see [examples/config_2020](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2020), [examples/config_2019](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_2019) and [examples/config_l2](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform//examples/config_l2)). Of course, you can also define your own topology using the configuration files. We explain how to do that in the following section and pages.
-
 
 ## [`AS_config.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/AS_config.txt)
 
@@ -61,3 +57,4 @@ C8: Name of the configuration file that describes the layer 2 topology
 
 In this example, the platform will build a mini-Internet comprising 12 ASes and 3 IXPs. Every AS comes preconfigured but AS 13 and 14.
 
+:infornation_source: At ETH, we use different topologies for the Tier1/Stub ASes (that are operated by the TA team) and the transit ASes (that are operated by the students) to limit the amount of resources used on our server. This why we use different configuration files for these two types of ASes. By default, we also also set krill (the Certificate Authority used for [RPKI](enable_rpki)) in AS1.
