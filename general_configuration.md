@@ -29,18 +29,18 @@ The following table shows an example of this configuration file.
 ```
 C1   C2    C3          C4                     C5              C6              C7              C8
 ------------------------------------------------------------------------------------------------
-1    AS  Config    l3_router_krill.txt    l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-2    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-11   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-12   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-5    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-6    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-15   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-16   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-3    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-4    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-13   AS  NoConfig  l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-14   AS  NoConfig  l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+1    AS  Config    l3_routers_krill.txt    l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+2    AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+11   AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+12   AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+5    AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+6    AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+15   AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+16   AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+3    AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+4    AS  Config    l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+13   AS  NoConfig  l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
+14   AS  NoConfig  l3_routers.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
 80  IXP  Config    N/A                    N/A             N/A             N/A             N/A
 81  IXP  Config    N/A                    N/A             N/A             N/A             N/A
 82  IXP  Config    N/A                    N/A             N/A             N/A             N/A
