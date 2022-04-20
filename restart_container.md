@@ -12,4 +12,4 @@ docker start CONTAINER_NAME
 
 :information_source: This script can take few minutes.
 
-:information_source: Sometimes the MAC address on some interfaces must follow a particular scheme (for instance the ones connected to the MATRIX container). Configuring these MAC addresses must be done manually.
+:information_source: Sometimes the MAC address on some interfaces must follow a particular scheme (for instance the ones connected to the `MATRIX` container). Configuring these MAC addresses must be done manually.
