@@ -5,6 +5,12 @@ You can do this through three configuration files that describe these layer-2 ne
 These configuration files are applied on one or more ASes, according to the `AS_config.txt` file.
 In the following, we explain each configuration file and give an example.
 
+The default configuration files decpited below build the following l2 network:
+
+<p align="center">
+<img src="images/l2-network.png" width="600"/>
+</p>
+
 :information_source: In case you do not want to have a layer-2 network in your mini-Internet, 
 just make the following configuration files empty.
 

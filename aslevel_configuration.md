@@ -19,12 +19,11 @@ The pattern of the AS-level topology is however hard coded in this script (diffe
 We provide different sizes of the topology, thus you can easily generate a 12-ASes topology or 70-ASes topology (use the `NB_ASES` variable
 in the source code to change the size).
 
-As an illustration, the following image shows a 12-ASes topology, which also is the default topology (it's a rather small topology, which is good start).
+As an illustration, the following image shows a 12-ASes topology, which also is the default topology (it's a rather small topology, which is good to start).
 
 <p align="center">
 <img src="images/as_level_topo.png" width="600"/>
 </p>
-
 
 
 :warning: The names of the routers are also hard coded in the script. Thus if you use another layer-3 topology, you will need to update this script.
