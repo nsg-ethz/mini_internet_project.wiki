@@ -1,7 +1,7 @@
 # General configuration
 
 We use several configuration files to configure the mini-Internet and define its topology at the different layers.
-The configuration files should be in the [config](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config).
+The configuration files must be in the [config](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config).
 They are organized as follow:
 
 ```
@@ -13,7 +13,7 @@ config/
     ├── l3_links.txt             [L3 internal topology]
     ├── l2_switches.txt           ^
     ├── l2_hosts.txt              |   [L2 topology]
-    └── l2_topology.txt           v   
+    └── l2_links.txt              v   
 ```
 
 ## Examples
@@ -27,23 +27,24 @@ The `AS_config.txt` is the main configuration file.
 It lists all the ASes and IXPs in the mini-Internet as well as the configuration files to use for every AS.
 The following table shows an example of this configuration file. 
 ```
-C1   C2    C3          C4                     C5              C6              C7              C8
-------------------------------------------------------------------------------------------------
-1    AS  Config    l3_router_krill.txt    l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-2    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-11   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-12   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-5    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-6    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-15   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-16   AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-3    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-4    AS  Config    l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-13   AS  NoConfig  l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-14   AS  NoConfig  l3_router.txt          l3_links.txt    l2_switches.txt l2_hosts.txt    l2_topology.txt 
-80  IXP  Config    N/A                    N/A             N/A             N/A             N/A
-81  IXP  Config    N/A                    N/A             N/A             N/A             N/A
-82  IXP  Config    N/A                    N/A             N/A             N/A             N/A
+C1   C2    C3             C4                                 C5                C6              C7          C8
+----------------------------------------------------------------------------------------------------------------------
+1	 AS	 Config	l3_routers_krill.txt	        l3_links_krill.txt	        empty.txt	    empty.txt	 empty.txt
+2	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+11	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+12	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+5	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+6	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+15	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+16	 AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
+3	 AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
+4	 AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
+13	 AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
+14	 AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
+81	 IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
+82	 IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
+80	 IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
+
 ```
 
 Below is the description of each column.
