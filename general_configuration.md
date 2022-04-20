@@ -37,10 +37,10 @@ C1   C2    C3             C4                                 C5                C
 6    AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
 15   AS	 Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
 16   AS  Config	l3_routers_tier1_and_stub.txt	l3_links_tier1_and_stub.txt	empty.txt	    empty.txt	 empty.txt
-3    AS  Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
-4    AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
-13   AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
-14   AS	 Config	l3_routers.txt	                l3_links.txt	            l2_switches.txt	l2_hosts.txt l2_links.txt
+3    AS  Config	l3_routers.txt	                l3_links.txt                l2_switches.txt	l2_hosts.txt l2_links.txt
+4    AS	 Config	l3_routers.txt	                l3_links.txt                l2_switches.txt	l2_hosts.txt l2_links.txt
+13   AS	 Config	l3_routers.txt	                l3_links.txt                l2_switches.txt	l2_hosts.txt l2_links.txt
+14   AS	 Config	l3_routers.txt	                l3_links.txt                l2_switches.txt	l2_hosts.txt l2_links.txt
 81   IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
 82   IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
 80   IXP Config	           N/A	                              N/A	               N/A	        N/A	         N/A
