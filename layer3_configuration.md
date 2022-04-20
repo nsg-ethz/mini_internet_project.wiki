@@ -4,7 +4,7 @@ The files `l3_routers.txt` and `l3_links.txt` describe the layer-3 topology.
 Besides the topology, additional parameters are set to different routers.
 We describe these two configuration files and their parameters in the following sections.
 
-The following default configuration file build the following l3 network:
+The default configuration files shown below build the following l3 network:
 
 <p align="center">
 <img src="images/l3-network.png" width="600"/>
