@@ -57,4 +57,6 @@ C8: Name of the configuration file that describes the layer 2 topology
 
 In this example, the platform will build a mini-Internet comprising 12 ASes and 3 IXPs. Every AS comes preconfigured but AS 13 and 14.
 
-:information_source: At ETH, we use different topologies for the Tier1/Stub ASes (that are operated by the TA team) and the transit ASes (that are operated by the students) to limit the amount of resources used on our server. This why we use different configuration files for these two types of ASes. By default, we also also set krill (the Certificate Authority used for [RPKI](enable_rpki)) in AS1.
+:information_source: At ETH Zurich, we use different topologies for the Tier1/Stub ASes (that are operated by the TA team) and the transit ASes (that are operated by the students) to limit the amount of resources used on our server. This is why we use different configuration files for these two types of ASes. By default, we also also set krill (the Certificate Authority used for [RPKI](enable_rpki)) in AS1.
+
+:warning: You can only configure the layer-2 networks in the configuration files `l2_switches.txt`, `l2_hosts.txt` and `l2_links.txt` (and only in those files). On the contrary, for the layer 3 network you can use different configuration files to define different layer-3 networks (like we do above).
