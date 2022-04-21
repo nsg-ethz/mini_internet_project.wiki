@@ -13,7 +13,11 @@ We now explain how to configure the mini-Internet webserver.
 The configuration must be done in the `setup/website_setup.sh` script.
 You must fill in the hostname and give an email to enable HTTPS. This information is then used to automatically obtain a certificate using LetsEncrypt (done by the `PROXY` container). In case HTTP is enough your you, just keep these variables empty.
 
-You can also configuration the ports used by the webserver setup or just use the default ones. Finally, you can configure your timezone.
+You can also configure the ports used by the webserver setup or just use the default ones.
+By default, port `80` is used for HTTP, `443` is used for HTTPS and `3000` is used to access the krill webserver.
+Note that the `krill` tab of the mini-Internet website is just a redirection to the krill webserver on port `3000`.
+
+Finally, you can configure your timezone.
 
 ## Port filtering to prevent DDos
 
