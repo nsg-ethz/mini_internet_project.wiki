@@ -1,6 +1,6 @@
 # The Mini-Internet Wiki
 
-You can use the sidebar of the right to access the documentation.
+You can use the sidebar on the right to access the documentation.
 
 Note that all the source code and configuration files used to run the mini-Internet are in the `platform` directory.
 In this documentation, we thus assume that you are in the `platform` directory.
