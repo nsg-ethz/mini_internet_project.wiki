@@ -19,6 +19,14 @@ Note that the `krill` tab of the mini-Internet website is just a redirection to 
 
 Finally, you can configure your timezone.
 
+## Webserver log
+
+You can see the log of the webserver simply with the following command:
+
+```
+docker logs WEB
+```
+
 ## Port filtering to prevent DDos
 
 Since the webserver is running in the server hosting the mini-Internet, we must avoid potential DDos attacks on the server.
