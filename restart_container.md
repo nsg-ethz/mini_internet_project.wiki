@@ -17,7 +17,7 @@ docker start CONTAINER_NAME
 ## Restarting the SSH proxy container
 
 It can happen that an SSH container fails if a student starts more than 100 processes in it (100 is the max number of processes that can run in this container). When this problem occurs, you can't access the docker container anymore, and you need to restart it following the procedure depicted above.
-Besides restarting the docker container, you also need to re-enable the SSH port forwarding that particular SSH proxy container. You can do that from the main server with the following command:
+Besides restarting the docker container, you also need to re-enable the SSH port forwarding for that particular SSH proxy container. You can do that from the main server with the following command:
 
 
 ```
