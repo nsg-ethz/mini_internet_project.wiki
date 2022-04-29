@@ -7,7 +7,7 @@ For instance if the container `CONTAINER_NAME` has crashed or has a problem, jus
 ```
 docker kill CONTAINER_NAME
 docker start CONTAINER_NAME
-./groups/restart_container.sh CONTAINER_NAME
+./groups/restart_container.sh CONTAINER_NAME     # Need sudo!
 ```
 
 :information_source: This script can take few minutes.
