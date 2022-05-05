@@ -35,3 +35,15 @@ using the keyword `routinator` for the value in C3 before the colon.
 In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `LUGA`.
 As for the CA, everything comes preconfigured: the validator listens on port 3323 for new connections with the routers.
 
+## Default ROAs
+
+You can configure default ROAs in the `config/roas/` directory. For every AS for which you want to create default ROAs, create the file `gX.txt` in this folder, with X the AS number for which to add the default ROAs. Write in this file every ROAs to add by default. For instance the file `g2.txt`:
+
+```
+# This file describes the ROAs that should be issued by the group's CA on startup
+
+R: 2.0.0.0/8 => 2
+A: 2.0.0.0/8 => 3
+```
+
+automatically creates two ROAs for `2.0.0.0/8` at startup. 
