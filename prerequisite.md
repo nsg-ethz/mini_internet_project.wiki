@@ -12,7 +12,7 @@ To run all the different components in the mini-Internet (hosts, switches, route
 
 Follow this [installation guide](https://docs.docker.com/install/linux/docker-ce/ubuntu/) to install docker.
 In the directory `docker_images` you can find all the Dockerfile and docker-start files used to build the containers.
-In case you want to add some functionalities into some of the docker containers, you can
+In case you want to add some functionality into some of the docker containers, you can
 update these files and build you own docker images:
 
 ```
@@ -21,7 +21,6 @@ docker build --tag=your_tag your_dir/
 
 Then, you have to manually update the scripts in the `setup` directory and run
 your custom docker images instead of the ones we provide by default.
-
 
 #### Install Open vSwitch
 
