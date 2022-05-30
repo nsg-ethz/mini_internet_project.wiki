@@ -21,12 +21,12 @@ Then restart the ssh service:
 sudo service ssh restart
 ```
 
-Finally, you must use the script `utils/ssh/port_fowarding.sh` that configures all the SSH tunnels automatically
+Finally, you must use the script [portforwarding.sh](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/utils/ssh/portforwarding.sh) that configures all the SSH tunnels automatically
 based on the configuration files. It also opens the corresponding ports using `ufw`.
-You can run this script with following command from the `platform` directory:
+You can run this script with the following command from the `platform` directory:
 
 ```
-sudo ./utils/ssh/port_forwarding.sh
+sudo ./utils/ssh/portforwarding.sh
 ```
 
 In case you want to delete the SSH forwarding rules that were created, you can use the following command:
@@ -35,4 +35,4 @@ In case you want to delete the SSH forwarding rules that were created, you can u
 for pid in $(ps aux | grep ssh | grep StrictHostKeyChecking | tr -s ' ' | cut -f 2 -d ' '); do sudo kill -9 $pid; done
 ```
 
-:warning: This command might also delete SSH tunnels that are unrelated to mini-Internet.  
+:warning: This command might also delete SSH tunnels that are unrelated to the mini-Internet.
