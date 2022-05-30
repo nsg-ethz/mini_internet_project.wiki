@@ -4,8 +4,8 @@ The last configuration file describes the AS-level topology
 and contains additional parameters such as which IP prefix to use for a given inter-AS link.
 
 The file `aslevel_links.txt` is used to build the mini-Internet whereas the file `aslevel_links_students.txt` 
-is a file that must be shared with the students and that contains useful information for them, such as
-with which ASes their own AS is directly connected to and which IP prefix to use for an inter-AS link.
+is part of the mini-Internet website and contains useful information for the students, such as
+with which ASes their own AS is directly connected and which IP prefix to use for inter-AS links.
 
 ## Automatic generation of the configuration files
 
