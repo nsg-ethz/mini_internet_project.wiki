@@ -22,4 +22,4 @@ Hop 5:  2.108.0.1 Echo reply (type=0/code=0)
 
 where 2.108.0.1 is an IP address of a host in AS2. You can see the path used by the packets to reach the destination IP.
 
-By default, the `MEASUREMENT` container is connected to the router `MILA` in every transit AS (see the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file). If for an AS none of the routers is connected to the `MEASUREMENT` container then you can't run a traceroute from that AS using the `MEASUREMENT` container. This is what happens with the Tier1 and Stub ASes in the default configuration files.
+By default, the `MEASUREMENT` container is connected to the router `MILA` in every transit AS (see the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file). If for one AS none of the routers is connected to the `MEASUREMENT` container, you cannot run a traceroute from that AS via the `MEASUREMENT` container. Using the default configuration files this is the case for the the Tier1 and Stub ASes. In other words, by default the `MEASUREMENT` container can only launch traceroutes from student ASes.
