@@ -7,7 +7,7 @@ The connectivity matrix indicates the networks that each group:
 - can reach with an invalid AS-level path (orange);
 - cannot reach (red).
 
-We determine reachability by sending periodic pings between all networks, if the ping succeeds, we consider the AS reachable. In addition to the ping, we compare the BGP looking glass outputs with the project topology to determine whether the path between two ASes is valid, i.e. if it does not violate any policies.
+We determine reachability by sending periodic pings between all networks. If the ping succeeds, we consider the AS reachable. In addition to the ping, we compare the BGP looking glass outputs with the project topology to determine whether the path between two ASes is valid, i.e. if it does not violate any policies.
 
 The source and destination hosts used for the ping can be configured in the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file (with the `MATRIX` and `MATRIX_TARGET` parameters).
 
@@ -18,7 +18,7 @@ increase the load on the server.
 
 The pings used by the matrix are sent from a `MATRIX` container that is connected to every AS. the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file indicates
 to which router in every group this container is connected to.
-Only the instructor can access the MATRIX container, from the server with:
+Only the instructor can access the MATRIX container directly from the server with:
 
 ```
 docker exec -it MATRIX bash
@@ -31,5 +31,4 @@ cd /home
 python ping.py
 ```
 
-The resulting connectivity file (`/home/connectivity.txt`) is thus processed by the `WEB` container to print the connectivity matrix.
-
+The resulting connectivity file (`/home/connectivity.txt`) is then processed by the `WEB` container to show the connectivity matrix on the website.
