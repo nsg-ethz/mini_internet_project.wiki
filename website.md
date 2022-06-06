@@ -27,7 +27,7 @@ You can see the log of the webserver simply with the following command:
 docker logs WEB
 ```
 
-## Port filtering to prevent DDos
+## Port filtering to prevent DDoS
 
-Since the webserver is running in the server hosting the mini-Internet, we must avoid potential DDos attacks on the server.
-We provide the script `utils/iptables/filters.sh` that applies some basic port filtering rules to mitigate these potential threats. 
+Since the webserver is running in the server hosting the mini-Internet, we must avoid potential DDoS attacks on the server.
+We provide the script `utils/iptables/filters.sh` that applies basic port filtering rules to mitigate some of these potential threats.
