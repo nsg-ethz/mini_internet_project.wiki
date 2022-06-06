@@ -1,12 +1,12 @@
 # Save configuration
 
-While doing the project, students may need to save the routers and switches configuration (e.g., to submit it).
-When building the mini-Internet, a script called `save_configs.sh` is automatically generated and aims at saving all the routers and switches configuration in a zip file. There is one `save_configs.sh` script for each group, which is available in the SSH proxy container of the corresponding group.
-Students can them download the zip file and see their configurations in their local machine. 
+While doing the project, students may need to save their router and switch configurations (e.g., to submit it at the end of the project).
+When building the mini-Internet, a script called `save_configs.sh` is automatically generated and aims at saving all the router and switch configurations into a zip file. There is one `save_configs.sh` script for each group, which is available in the SSH proxy container of the corresponding group (use `./save_configs.sh`).
+Students can then download the zip file to their local machine (e.g., using `scp`).
 
 ### Restore configuration
 
-A complementary script `restore_configs.sh` is also available and restores a router's configuration (or all routers) from a saved configuration. Reloading a switch's configuration is not supported.
+A complementary script `restore_configs.sh` is also available and restores a router's configuration (or all routers') from a saved configuration. Reloading a configuration of a switch is not supported at the moment.
 
 ### Restarting ospfd
 
