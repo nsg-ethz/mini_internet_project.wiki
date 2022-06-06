@@ -13,7 +13,7 @@ This script takes the following mandatory arguments:
 For instance, the following command will make AS5 hijack part of AS13's prefix:
 
 ```
-./run_hijack 5 13.104.0.0/25
+./run_hijack 5 13.104.0.0/25 100
 ```
 
 There are two optional arguments:
