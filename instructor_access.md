@@ -20,5 +20,5 @@ Hosts and switches do not have a CLI, so once you are in the container you can d
 
 ## SSH-based
 
-A public key is automatically added into all the SHH containers, and the paired private key is available in `groups/id_rsa`. 
+A public key is automatically added into all the SSH containers, and the paired private key is available in `groups/id_rsa`. 
 The instructor can thus use this pair of keys to access all the SSH containers with ssh (using the `-i` parameter).
