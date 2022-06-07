@@ -1,7 +1,10 @@
 # Slack integration
 
 During the project at ETH Zürich, we also operate a Slack workspace dedicated to our lecture and the mini-Internet project.
-We use a couple of Slack integration that improve students' experience. We describe them in this section.
+We use a couple of Slack integrations (using Slack Incooming [webhooks](https://api.slack.com/messaging/webhooks) that improve students' experience. 
+We describe them in this section.
+
+:point_right: For each script, you will have to update the webhook URL so that it corresponds to your Slack workspace.
 
 ## Connectivity Robot
 
