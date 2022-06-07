@@ -97,8 +97,8 @@ Below is the description of each column:
 * **C2:** The name of the first switch of the link.
 * **C3:** Name of the L2 network where the second switch of the link is located.
 * **C4:** The name of the second switch of the link.
-* **C5:** The throughput of the link between the host and the switch.
-* **C6:** The delay of the link between the host and the switch.
+* **C5:** The throughput of the link between the host and the switch (in Kbps).
+* **C6:** The delay of the link between the host and the switch (in ms).
 
 :information_source: The names of the layer-2 networks should be identical for the two switches
 since it is not possible to connect two switches that are in two different L2 networks.
