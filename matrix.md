@@ -9,9 +9,9 @@ The connectivity matrix indicates the networks that each group:
 
 We determine reachability by sending periodic pings between all networks. If the ping succeeds, we consider the AS reachable. In addition to the ping, we compare the BGP looking glass outputs with the project topology to determine whether the path between two ASes is valid, i.e. if it does not violate any policies. 
 
-We determine the validity of a path by looking at all the possible paths and not only the best ones. Thus, as soon as one path from _i_ to _j_ is invalid, the _(i,j)_ cell will be orange (assuming data-plane connectivity).
-
 The source and destination hosts used for the ping can be configured in the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file (with the `MATRIX` and `MATRIX_TARGET` parameters).
+
+We determine the validity of a path by looking at all the possible paths and not only the best ones. Thus, as soon as one path from _i_ to _j_ is invalid, the _(i,j)_ cell will be orange (assuming data-plane connectivity).
 
 ## Turn on the connectivity matrix
 
