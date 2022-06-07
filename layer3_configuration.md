@@ -86,5 +86,5 @@ Below is the description of each column:
 
 * **C1:** Name of the router at one end of the link. 
 * **C2:** Name of the router at the other end of the link.
-* **C3:** The throughput of the link.
-* **C4:** The delay of the link.
+* **C3:** The throughput of the link (in Kbps).
+* **C4:** The delay of the link (in ms).
