@@ -6,4 +6,5 @@ However, in case they are really not used, you will need to configure these ASes
 We thus provide a script that autoconfigures the layer 3 part of a given AS. 
 
 The script is available in the `utils/autoconfiguration/configure_as.sh` directory.
-Before running it, you simply need to update the `PLATFORM_DIR` variable and also write each AS you want to autoconfigure.
+Before running it, you simply need to update the following three variables:
+`PLATFORM_DIR`, `ASN_TO_CONFIGURE`, and `ROUTER_NAMES`. Further information about these variables is available in the script.
