@@ -34,6 +34,8 @@ using the keyword `routinator` for the value in C3 before the colon.
 In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `LUGA`.
 As for the CA, everything comes preconfigured: the validator listens on port 3323 for new connections with the routers.
 
+:point_right: We use [routinator](https://github.com/NLnetLabs/routinator) for the validator, yet there exists several other validators such as [OpenBSD rpki-client](https://www.rpki-client.org/).
+
 ## Default ROAs
 
 You can configure default ROAs in the `config/roas/` directory (which first needs to be created). For every AS for which you want to create default ROAs, create the file `gX.txt` in this folder, with X the corresponding AS number. For instance the file for group group 2 (`g2.txt`) could look like this:
