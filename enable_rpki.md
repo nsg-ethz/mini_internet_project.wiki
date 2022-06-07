@@ -45,4 +45,4 @@ R: 2.0.0.0/8 => 2
 A: 2.0.0.0/8 => 3
 ```
 
-The first line starting with 'R' means that a ROA for `2.0.0.0/8` and AS2 is automatically removed at startup. The second line starting with 'A' means that a ROA for `2.0.0.0/8` and AS3 is automatically created at startup.
+The first line starting with `R` means that a ROA for `2.0.0.0/8` and AS2 is automatically removed at startup. The second line starting with `A` means that a ROA for `2.0.0.0/8` and AS3 is automatically created at startup.
