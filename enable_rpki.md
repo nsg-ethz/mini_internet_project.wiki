@@ -39,10 +39,10 @@ As for the CA, everything comes preconfigured: the validator listens on port 332
 You can configure default ROAs in the `config/roas/` directory (which first needs to be created). For every AS for which you want to create default ROAs, create the file `gX.txt` in this folder, with X the corresponding AS number. For instance the file for group group 2 (`g2.txt`) could look like this:
 
 ```
-# This file describes the ROAs that should be issued by the group's CA on startup
+# This file describes the ROAs that should be issued or removed by the group's CA on startup
 
 R: 2.0.0.0/8 => 2
 A: 2.0.0.0/8 => 3
 ```
 
-It automatically creates two ROAs for `2.0.0.0/8` at startup. 
+The first line starting with 'R' means that a ROA for `2.0.0.0/8` and AS2 is automatically removed at startup. The second line starting with 'A' means that a ROA for `2.0.0.0/8` and AS3 is automatically created at startup.
