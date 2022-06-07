@@ -69,8 +69,8 @@ Below is the description of each column:
 * **C2:** Docker image to use for this host.
 * **C3:** The name of the L2 network the host belongs to.
 * **C4:** The name of the switch to which the host is connected.
-* **C5:** The throughput of the link between the host and the switch.
-* **C6:** The delay of the link between the host and the switch.
+* **C5:** The throughput of the link between the host and the switch (in Kbps).
+* **C6:** The delay of the link between the host and the switch (in ms).
 * **C7:** The VLAN to which the host belongs to.
 
 :information_source: Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
