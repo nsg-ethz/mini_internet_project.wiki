@@ -48,4 +48,4 @@ You must have OpenSSL installed with `SECLEVEL`<=2. It should be the case by def
 
 - To prevent accidental shutdowns/reboots, you can also install the [`molly-guard`](https://packages.ubuntu.com/impish/molly-guard) package.
 
-- Some servers may list all the existing interfaces in the greeting message with the following `etc/update-motd.d/50-landscape-sysinfo`. Because the mini-internet creates a lot of virtual interfaces, generating this greeting message thus takes time, preventing promptly sshing into the server. We thus recommend preventing this script from generating its output at login using `sudo chmod -x /etc/update-motd.d/50-landscape-sysinfo`.
+- Some servers may list all the existing interfaces in the greeting message using the following `etc/update-motd.d/50-landscape-sysinfo`. Because the mini-internet creates a lot of virtual interfaces, generating this greeting message thus takes time, preventing promptly sshing into the server. We thus recommend preventing this script from generating its output at login using `sudo chmod -x /etc/update-motd.d/50-landscape-sysinfo`.
