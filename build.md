@@ -21,7 +21,7 @@ When building the mini-Internet, a directory called `groups` is created and all 
 :information_source: You may need to increase the number of INotify instances that can be created per real user ID with the command 
 
 ```
-fs.inotify.max_user_instances = 1024
+sudo sysctl fs.inotify.max_user_instances=1024
 ```
 
 #### Default configuration
