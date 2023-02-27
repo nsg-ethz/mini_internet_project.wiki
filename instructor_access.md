@@ -8,7 +8,11 @@ If you are the instructor and have access to the server hosting the mini-Interne
 docker exec -it 1_ZURIrouter bash
 ```
 
-If you are in the router container, run `vtysh` to access the CLI of that router.
+If you are in the router container, run `vtysh` to access the CLI of that router. You can also directly go into the router shell:
+
+```
+docker exec -it 1_ZURIrouter vtysh
+```
 
 The following example shows you how to access the switch S1 in the L2 network DCN of AS3:
 
