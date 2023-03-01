@@ -97,13 +97,17 @@ Below is the description of each column:
 * **C8:** The delay of the link.
 * **C9:** Two possible cases:
     - When its an AS-to-AS link: IP prefix to use for the eBGP sessions.
-    - When its an AS-to-IXP link: with which participants of the IXP the AS should peer with (comma-separated list of AS numbers).
+    - When its an AS-to-IXP link: to which _other_ ASes the IXP is allowed to advertise the prefix.
+
+with which participants of the IXP the AS should peer with (comma-separated list of AS numbers).
 
 To illustrate, the second line indicates that `ZURI` in AS1 is connected to `BASE` in AS3, and AS1 is the provider of AS3.
 
 To reduce the server load, an IXP AS contains only one router. Therefore, C5 is `None` when there is an IXP.
 
-C9 is used to autoconfigure the different networks and achieve network-wide connectivity when using the `Config` flag in the `AS_config.txt` configuration file. 
+C9 is used to autoconfigure the different networks and achieve network-wide connectivity when using the `Config` flag in the `AS_config.txt` configuration file. For example, if AS 1 uses "1,2,11,12", the IXP would forward the advertisement to ASes 1, 2, 11, and 12. You can be fairly liberal in setting these values: if the IXP is not connected to one of the ASes, it is simply ignored; e.g. using "1,2,11,12,999" would have the same effect.
+You only need to be careful _not_ to advertise your prefix to direct or indirect customers via the IXP, as this would invalidate business relations.
+For example, AS 1 should not advertise to AS 3 via IXP 81.
 
 ## [`aslevel_links_students.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/aslevel_links_students.txt)
 
