@@ -26,11 +26,18 @@ Only the instructor can access the MATRIX container directly from the server wit
 docker exec -it MATRIX bash
 ```
 
-To start the ping and turn on the matrix, just run the following script (we recommend to run it from a `tmux` session so that it never stops):
+By default, the scripts start and then pause the matrix container to avoid overhead. To start the pings, run:
 
 ```
-cd /home
-python ping.py
+docker container unpause MATRIX
 ```
 
-The resulting connectivity file (`/home/connectivity.txt`) is then processed by the `WEB` container to show the connectivity matrix on the website.
+and similarly, run
+
+```
+docker container pause MATRIX
+```
+
+to pause it again.
+
+Do **not** stop or remove the Matrix container, as this can complicate restarting it. We recommend only using `pause`.
