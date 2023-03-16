@@ -12,7 +12,7 @@ To build the mini-Internet, you need sudo privileges and must install the follow
 Set probe_interfaces false
 ```
 
-By default, sudo probes all interfaces for their IP addresses to enable IP-based access rules. The mini-internet will create hundreds of virtual interfaces, and can slow down sudo (and thus your access to the server) down to a crawl. Disabling the probing avoids this issue.
+By default, sudo probes all interfaces for their IP addresses to enable IP-based access rules. The mini-internet will create hundreds of virtual interfaces, and can slow down sudo (and thus your access to the server) down to a crawl. Disabling the probing avoids this issue. [sudo.conf docs](https://manpages.ubuntu.com/manpages/focal/en/man5/sudo.conf.5.html)
 
 
 :information_source:  We allocate two cores to the docker containers, thus the server hosting the mini-Internet needs at least two cores.
