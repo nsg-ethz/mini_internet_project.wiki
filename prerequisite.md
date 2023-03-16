@@ -1,7 +1,19 @@
-## Prerequisite
+## Prerequisites and Server Configuration
 
 We run our mini-Internet on a server with Ubuntu 20.04 and the linux kernel 5.4.0. 
 To build the mini-Internet, you need sudo privileges and must install the following software on the server that hosts the mini-Internet.
+
+⚠️ Importantly, you should update your `/etc/sudo.conf` before starting the mini-internet. Add the following line:
+
+```
+/etc/sudo.conf
+--------------
+
+Set probe_interfaces false
+```
+
+By default, sudo probes all interfaces for their IP addresses to enable IP-based access rules. The mini-internet will create hundreds of virtual interfaces, and can slow down sudo (and thus your access to the server) down to a crawl. Disabling the probing avoids this issue.
+
 
 :information_source:  We allocate two cores to the docker containers, thus the server hosting the mini-Internet needs at least two cores.
 If you want to try it out with one core, you will have to update the [`container_setup.sh`](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/setup/container_setup.sh) script and allocate one core only to every docker container.
