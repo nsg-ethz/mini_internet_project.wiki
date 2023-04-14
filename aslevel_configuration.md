@@ -105,7 +105,7 @@ To reduce the server load, an IXP AS contains only one router. Therefore, C5 is 
 
 C9 is used to autoconfigure the different networks and achieve network-wide connectivity when using the `Config` flag in the `AS_config.txt` configuration file. For example, if AS 1 uses "1,2,11,12", the IXP would forward the advertisement to ASes 1, 2, 11, and 12. You can be fairly liberal in setting these values: if the IXP is not connected to one of the ASes, it is simply ignored; e.g. using "1,2,11,12,999" would have the same effect.
 You only need to be careful _not_ to advertise your prefix to direct or indirect customers via the IXP, as this would invalidate business relations.
-For example, AS 1 should not advertise to ASes 3 or 5 via IXP 81.
+For example, AS 1 should not advertise to ASes 3 or 5 via IXP 81. By default, the stub (or buffer, see below) ASes do not follow this rule and advertise to their own region to give students some advertisements they can deny. This makes debugging their filters easier. You can disable this in the script.
 
 > When creating these config files yourself, you should only have a single line in the config file for each link, not one line per endpoint.
 
@@ -146,3 +146,14 @@ If you also want concrete IP addresses assigned between student ASes, you can se
 > You can modify the content of this file at runtime: the website will automatically show the newest version.
 
 > When creating this file manually, you need one line _per_ endpoint, including the IP address on this side of the link.
+
+## Permanent hijacks between stubs
+
+To allow better testing of RPKI, the stub ASes can try to permanently hijack each others prefix (only for ASes in the same region).
+This is experimental and disabled by default, but you can enable it in the script.
+If you enable this, two additional auto-configured ASes are added to each region to act as a buffer between the malicious stubs and student ASes, such that all students can set up connections to their customers in the same way, and do not have to consider malicious customers.
+Also, if the stubs are malicious, the buffer ASes will take the role of advertising "too much" via the IXP.
+
+We recommend doing some preliminary testing if you use this (experimental) feature.
+In particular, the MATRIX and MEASUREMENT services in the stub topo need to be carefully placed such that the pings and traceroutes do not end in black holes.
+The border routers that propagate the hijacks have default rules for the hijacked prefix -- if e.g. the matrix pings go over the border routers, the response will be blackholed.
