@@ -20,7 +20,7 @@ You must keep the filenames written above, except for the layer-3 configuration 
 
 ## [`AS_config.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/AS_config.txt)
 
-:information_source: We automatically generate this file using a script, which we will [explain in a following section](../ASlevel_configuration).
+:information_source: We automatically generate this file using a script, which we will [explain in a following section](../wiki/ASlevel_configuration).
 
 The `AS_config.txt` is the main configuration file.
 It lists all the ASes and IXPs in the mini-Internet as well as the configuration files to use for every AS.
