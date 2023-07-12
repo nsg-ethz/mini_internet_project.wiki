@@ -20,7 +20,7 @@ Open the following ports:
 Close the following ports:
 ```
 3080: used to access the krill webserver locally with HTTP.
-8080: used to access the main webserver locally with HTTP.
+8000: used to access the main webserver locally with HTTP.
 all the other unnecessary ports.
 ```
 
