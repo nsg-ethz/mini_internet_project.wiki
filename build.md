@@ -6,6 +6,7 @@ To build the mini-Internet, first clone the mini-Internet repository to your ser
 git clone git@github.com:nsg-ethz/mini_internet_project.git
 cd mini_internet_project/platform/
 ```
+> Don't forget to check the [prerequisite page](prerequisite).
 
 After editing the configuration files, run the startup script:
 
