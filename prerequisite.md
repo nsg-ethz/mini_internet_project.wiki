@@ -56,6 +56,13 @@ sudo apt-get install openvpn
 
 You must have OpenSSL installed with `SECLEVEL`<=2. It should be the case by default.
 
+#### Install Linux extra kernel modules 
+
+You may not yet have the set of extra kernel modules available. You can install them by running
+```bash
+sudo apt install linux-modules-extra-`uname -r`
+```
+
 #### Miscellaneous
 
 - To prevent accidental shutdowns/reboots, you can also install the [`molly-guard`](https://packages.ubuntu.com/impish/molly-guard) package.
