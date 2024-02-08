@@ -7,7 +7,7 @@ The access to the proxy container (from the real Internet) is made possible by i
 that forward SSH connections to the corresponding proxy container based on the port number used.
 We now explain how to setup the port forwarding.
 
-First of all, make sure the following options are set to true in `/etc/sshd_config` on your host server:
+First of all, make sure the following options are set to true in `/etc/ssh/sshd_config` on your host server:
 
 ```
 GatewayPorts yes
