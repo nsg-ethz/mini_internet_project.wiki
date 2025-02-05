@@ -20,4 +20,5 @@ Aside from that, do not use AS99 as port 99 is used for [active probing](active_
 The scheme used to allocate the prefixes within the mini-Internet comes from the [subnet_config.sh](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/config/subnet_config.sh) script.
 You can edit this script to change how the prefixes are allocated within the mini-Internet.
 
-:warning: Note that this has not yet been fully tested and some features might no longer work if you change the prefix allocation scheme. 
+>[!WARNING]
+> Note that this has not yet been fully tested and some features might no longer work if you change the prefix allocation scheme. 
