@@ -35,4 +35,5 @@ And if you want to access the switch `S1` in the L2 network `DCN`, use the follo
 
 Once in a host, switch or router, just type `exit` to go back to the proxy container.
 
-:exclamation: Important to note, as some of our students are not too familiar with SSH, we give each student group a password to access their proxy container. However, it would also be possible to add the student's public keys to the corresponding proxy containers in order to achieve a key-based SSH authentication.
+>[!IMPORTANT]
+> As some of our students are not too familiar with SSH, we give each student group a password to access their proxy container. However, it would also be possible to add the student's public keys to the corresponding proxy containers in order to achieve a key-based SSH authentication.
