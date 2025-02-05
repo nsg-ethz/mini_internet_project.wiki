@@ -29,4 +29,5 @@ The `file ca.crt` is automatically generated during the mini-Internet setup. It 
 
 When connected, the student should see an interface called `tap0` with a corresponding IP address. This interface is directly connected to the mini-Internet.
 
-:exclamation: VPN access from other operating systems than Linux/Ubuntu (such as Windows) might also be possible but was not tested by us.
+>[!IMPORTANT]
+> VPN access from other operating systems than Linux/Ubuntu (such as Windows) might also be possible but was not tested by us.
