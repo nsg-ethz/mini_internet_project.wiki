@@ -20,7 +20,8 @@ To activate the CA, we need configure one host within the mini-Internet to be th
 To do that configure it in the `l3_routers.txt` file by setting the value in C3 before the colon to `krill`.
 For instance, in the default configuration that we provide, the host connected to the router `ZURI` in AS1 hosts krill.
 
-:exclamation: For now, the implementation allows only one CA within the mini-Internet. We ensure this by using different `l3_routers.txt`, 
+>[!CAUTION]
+> For now, the implementation allows only one CA within the mini-Internet. We ensure this by using different `l3_routers.txt`, 
 one for AS1 that includes the CA, and other ones without the CA for the other ASes.
 
 The CA comes preconfigured, there is nothing else do that but updating the `l3_routers.txt` configuration file. The publication server will also be automatically created.
@@ -34,7 +35,8 @@ using the keyword `routinator` for the value in C3 before the colon.
 In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `LUGA`.
 As for the CA, everything comes preconfigured: the validator listens on port 3323 for new connections with the routers.
 
-:point_right: We use [routinator](https://github.com/NLnetLabs/routinator) for the validator, yet there exists several other validators such as [OpenBSD rpki-client](https://www.rpki-client.org/).
+>[!NOTE]
+> We use [routinator](https://github.com/NLnetLabs/routinator) for the validator, yet there exists several other validators such as [OpenBSD rpki-client](https://www.rpki-client.org/).
 
 ## Default ROAs
 
