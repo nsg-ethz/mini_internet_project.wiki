@@ -3,6 +3,7 @@
 The mini-Internet automatically creates a webserver that runs in a dedicated container called `WEB` and 
 in which several monitoring tools are available.
 
+>[!IMPORTANT]
 > To access the `WEB` container from outside, we use a `PROXY` container.
 
 Once the mini-Internet has started, you can access the webserver with the following URL: `https://your-server-domain`.
