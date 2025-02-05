@@ -35,4 +35,5 @@ In case you want to delete the SSH forwarding rules that were created, you can u
 for pid in $(ps aux | grep ssh | grep StrictHostKeyChecking | tr -s ' ' | cut -f 2 -d ' '); do sudo kill -9 $pid; done
 ```
 
-:warning: This command might also delete SSH tunnels that are unrelated to the mini-Internet.
+>[!WARNING]
+> This command might also delete SSH tunnels that are unrelated to the mini-Internet.
