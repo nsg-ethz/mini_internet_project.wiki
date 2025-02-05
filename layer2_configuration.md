@@ -11,7 +11,8 @@ The default configuration files depicted below build the following L2 network:
 <img src="images/l2-network.png" width="600"/>
 </p>
 
-:information_source: In case you do not want to have a layer-2 network in your mini-Internet, 
+>[!NOTE]
+> In case you do not want to have a layer-2 network in your mini-Internet, 
 just make the following configuration files empty.
 
 ## [`l2_switches.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_switches.txt)
@@ -38,7 +39,8 @@ Below is the description of each column:
 
 Note that a router can only be connected to one L2 network, but a layer 2 network can be connected to one or more routers.
 
-:information_source: When a switch is connected to a router, it must also be indicated in the third column of the `l3_router.txt` configuration file,
+>[!NOTE]
+> When a switch is connected to a router, it must also be indicated in the third column of the `l3_router.txt` configuration file,
 which lists the L3 routers. In the `l3_router.txt` configuration file, the name of the L2 network must always be preceded by `L2-`.
 
 ## [`l2_hosts.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_hosts.txt)
@@ -73,7 +75,8 @@ Below is the description of each column:
 * **C6:** The delay of the link between the host and the switch (in ms).
 * **C7:** The VLAN to which the host belongs to.
 
-:information_source: Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
+>[!NOTE]
+> Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
 In the example above, there are three VPNs (`vpn_1`, `vpn_2` and `vpn_3`), all in `DCN`.
 
 ## [`l2_links.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_links.txt)
@@ -100,5 +103,6 @@ Below is the description of each column:
 * **C5:** The throughput of the link between the host and the switch (in Kbps).
 * **C6:** The delay of the link between the host and the switch (in ms).
 
-:information_source: The names of the layer-2 networks should be identical for the two switches
+>[!NOTE]
+> The names of the layer-2 networks should be identical for the two switches
 since it is not possible to connect two switches that are in two different L2 networks.
