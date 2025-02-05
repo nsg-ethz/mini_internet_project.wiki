@@ -8,7 +8,8 @@ sudo ./cleanup/cleanup.sh .
 
 However, this script uses the configuration files as basis, thus if they have changed since the time the mini-Internet was built, or if the mini-Internet did not set up properly, some parts might not be deleted. That could be problematic if you try to start a new mini-Internet afterwards. We thus also provide a script that simply deletes **all** the ethernet pairs, containers, switches and OpenVPN processes.
 
-:warning: :warning: :warning: This also includes containers, switches and ethernet pairs which do _not_ belong to the mini-Internet (e.g., your very important Docker container running experiments)!
+>[!CAUTION]
+> This also includes containers, switches and ethernet pairs which do _not_ belong to the mini-Internet (e.g., your very important Docker container running experiments)!
 
 ```
 sudo ./cleanup/hard_reset.sh
