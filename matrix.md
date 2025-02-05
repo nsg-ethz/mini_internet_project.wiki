@@ -40,5 +40,5 @@ docker container pause MATRIX
 
 to pause it again.
 
->[!CAUTION]
+>[!TIP]
 > Do **not** stop or remove the Matrix container, as this can complicate restarting it. We recommend only using `pause`.
