@@ -20,7 +20,8 @@ You must keep the filenames written above, except for the layer-3 configuration 
 
 ## [`AS_config.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/AS_config.txt)
 
-:information_source: We automatically generate this file using a script, which we will [explain in a following section](../wiki/ASlevel_configuration).
+>[!NOTE]
+> We automatically generate this file using a script, which we will [explain in a following section](../wiki/ASlevel_configuration).
 
 The `AS_config.txt` is the main configuration file.
 It lists all the ASes and IXPs in the mini-Internet as well as the configuration files to use for every AS.
@@ -57,6 +58,8 @@ Below you find the description for each column:
 
 In this example, the platform will build a mini-Internet comprising 12 ASes and 3 IXPs. Every AS comes preconfigured but AS 13 and 14.
 
-:information_source: At ETH Zürich, we use different topologies for the Tier1/Stub ASes (which are operated by the TA team) and the transit ASes (which are operated by the students) to limit the amount of resources used on our server. This is why we use different configuration files for these two types of ASes. By default, we also set krill (the Certificate Authority used for [RPKI](enable_rpki)) in AS1.
+>[!NOTE]
+> At ETH Zürich, we use different topologies for the Tier1/Stub ASes (which are operated by the TA team) and the transit ASes (which are operated by the students) to limit the amount of resources used on our server. This is why we use different configuration files for these two types of ASes. By default, we also set krill (the Certificate Authority used for [RPKI](enable_rpki)) in AS1.
 
-:warning: You can only configure the layer-2 networks in the configuration files `l2_switches.txt`, `l2_hosts.txt` and `l2_links.txt` (and only in those files). On the contrary, for the layer 3 networks, you can use different configuration files to define different layer-3 networks (like we do above).
+>[!WARNING]
+> You can only configure the layer-2 networks in the configuration files `l2_switches.txt`, `l2_hosts.txt` and `l2_links.txt` (and only in those files). On the contrary, for the layer 3 networks, you can use different configuration files to define different layer-3 networks (like we do above).
