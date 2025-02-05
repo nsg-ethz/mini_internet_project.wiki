@@ -1,4 +1,5 @@
-:warning: We are currently merging updates from this year's iteration of our lecture from the `commnet-23` branch back into the main branch. While we are doing this, we are also updating the wiki to ensure that all information is consistent. Unfortunately, git wikis are separate from branches, so while these efforts are ongoing, there may be a disconnect between wiki and code. If you need to set up the mini internet right now, please contact us so we can help you use the latest code. In a few days, everything will be in sync again.
+>[!WARNING]
+> We are currently merging updates from this year's iteration of our lecture from the `commnet-23` branch back into the main branch. While we are doing this, we are also updating the wiki to ensure that all information is consistent. Unfortunately, git wikis are separate from branches, so while these efforts are ongoing, there may be a disconnect between wiki and code. If you need to set up the mini internet right now, please contact us so we can help you use the latest code. In a few days, everything will be in sync again.
 
 # AS-level configuration
 
@@ -31,7 +32,8 @@ It's a rather small topology, ideal for testing.
 </p>
 
 
-:warning: The script requires the names of routers, and which routers are connected to which provider/customer/peer/ixp. Thus, if you changed the layer-3 topology, you _must_ update the script accordingly. All changeable parameters are clearly indicated at the top of the script.
+>[!WARNING]
+> The script requires the names of routers, and which routers are connected to which provider/customer/peer/ixp. Thus, if you changed the layer-3 topology, you _must_ update the script accordingly. All changeable parameters are clearly indicated at the top of the script.
 
 If you want to use your own AS-level topology with a different structure, you must create the corresponding config files manually or by using a custom script.
 
@@ -107,6 +109,7 @@ C9 is used to autoconfigure the different networks and achieve network-wide conn
 You only need to be careful _not_ to advertise your prefix to direct or indirect customers via the IXP, as this would invalidate business relations.
 For example, AS 1 should not advertise to ASes 3 or 5 via IXP 81. By default, the stub (or buffer, see below) ASes do not follow this rule and advertise to their own region to give students some advertisements they can deny. This makes debugging their filters easier. You can disable this in the script.
 
+>[!IMPORTANT]
 > When creating these config files yourself, you should only have a single line in the config file for each link, not one line per endpoint.
 
 
@@ -143,8 +146,10 @@ By default, IPs are pre-selected for student ASes connected to pre-configured TA
 For links between student ASes, only a subnet is shown, such that students may negotiate the details of their connection between each other.
 If you also want concrete IP addresses assigned between student ASes, you can set the respective parameter in the `generate_connections.py` script.
 
+>[!IMPORTANT]
 > You can modify the content of this file at runtime: the website will automatically show the newest version.
 
+>[!IMPORTANT]
 > When creating this file manually, you need one line _per_ endpoint, including the IP address on this side of the link.
 
 ## Permanent hijacks between stubs
