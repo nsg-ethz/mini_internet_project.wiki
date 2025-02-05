@@ -4,7 +4,8 @@ During the project at ETH Zürich, we also operate a Slack workspace dedicated t
 We use a couple of Slack integrations (using Slack Incooming [webhooks](https://api.slack.com/messaging/webhooks) that improve students' experience. 
 We describe them in this section.
 
-:point_right: For each script, you will have to update the webhook URL so that it corresponds to your Slack workspace.
+>[!IMPORTANT]
+> For each script, you will have to update the webhook URL so that it corresponds to your Slack workspace.
 
 ## Connectivity Robot
 
@@ -19,4 +20,5 @@ One TA can thus kill some of the processes running in the SSH proxy container to
 In case this threshold is reached, accessing the SSH proxy container might no longer be possible (even using the docker commands) and you need
 to [restart the container](restart_container).
 
-:exclamation: We are currently working on ways to automate this process.
+>[!NOTE]
+> We are currently working on ways to automate this process.
