@@ -66,25 +66,26 @@ This file lists all the links in the layer-3 topology.
 The following table shows an example of this configuration file. 
 
 ```
- C1      C2       C3    C4
----------------------------
-ZURI	BASE	100000	20
-ZURI	GENE	100000	20
-ZURI    LUGA    100000	20
-ZURI	MUNI    10000 	100
-ZURI    VIEN    10000	100
-BASE    GENE    100000	20
-BASE    MUNI    10000 	100
-BASE    LYON    10000 	100
-GENE    LUGA    100000 	20
-GENE    LYON    10000   100
-LUGA    MILA    10000   100
-LUGA    VIEN    10000   100
+ C1      C2       C3     C4      C5
+------------------------------------
+ZURI	BASE	10mbit   5ms    50ms
+ZURI	GENE	1mbit    5ms    50ms
+ZURI    LUGA    10mbit   5ms    50ms
+ZURI	MUNI    1mbit    5ms    30ms
+ZURI    VIEN    20mbit   5ms    50ms
+BASE    GENE    1mbit    10ms   100ms
+BASE    MUNI    1mbit    5ms    50ms
+BASE    LYON    1mbit    5ms    50ms
+GENE    LUGA    1mbit    5ms    50ms
+GENE    LYON    1mbit    5ms    50ms
+LUGA    MILA    5mbit    5ms    50ms
+LUGA    VIEN    1mbit    5ms    50ms
 ```
 
 Below is the description of each column:
 
 * **C1:** Name of the router at one end of the link. 
 * **C2:** Name of the router at the other end of the link.
-* **C3:** The throughput of the link (in Kbps).
-* **C4:** The delay of the link (in ms).
+* **C3:** The throughput of the link.
+* **C4:** The delay of the link.
+* **C5:** The maximum time a packet will be buffered before it is dropped.
