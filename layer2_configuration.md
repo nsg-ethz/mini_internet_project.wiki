@@ -50,19 +50,19 @@ This file lists the hosts that are in the layer 2 network along with their param
 The following table shows an example of such a configuration file. 
 
 ```
-C1                   C2         C3    C4     C5      C6     C7
----------------------------------------------------------------
-FIFA_1   miniinterneteth/d_host DCN   S1    10000   1000    10
-UEFA_1   miniinterneteth/d_host DCN   S1    10000   1000    20
-vpn_1    miniinterneteth/d_host DCN   S1    10000   1000    30
-FIFA_2   miniinterneteth/d_host DCN   S2    10000   1000    10
-UEFA_2   miniinterneteth/d_host DCN   S2    10000   1000    20
-vpn_2    miniinterneteth/d_host DCN   S2    10000   1000    30
-FIFA_3   miniinterneteth/d_host	DCN   S3    10000   1000    10
-UEFA_3   miniinterneteth/d_host DCN   S3    10000   1000    20
-vpn_3    miniinterneteth/d_host DCN   S3    10000   1000    30
-FIFA_4   miniinterneteth/d_host DCS   S4    10000   1000    10
-UEFA_4   miniinterneteth/d_host DCS   S4    10000   1000    20
+C1                   C2         C3    C4      C5     C6      C7     C8
+-----------------------------------------------------------------------
+FIFA_1   miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    10
+UEFA_1   miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    20
+vpn_1    miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    30
+FIFA_2   miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    10
+UEFA_2   miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    20
+vpn_2    miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    30
+FIFA_3   miniinterneteth/d_host	DCN   S3    10mbit   1ms    50ms    10
+UEFA_3   miniinterneteth/d_host DCN   S3    10mbit   1ms    50ms    20
+vpn_3    miniinterneteth/d_host DCN   S3    10mbit   1ms    50ms    30
+FIFA_4   miniinterneteth/d_host DCS   S4    10mbit   1ms    50ms    10
+UEFA_4   miniinterneteth/d_host DCS   S4    10mbit   1ms    50ms    20
 ```
 
 Below is the description of each column:
@@ -71,9 +71,10 @@ Below is the description of each column:
 * **C2:** Docker image to use for this host.
 * **C3:** The name of the L2 network the host belongs to.
 * **C4:** The name of the switch to which the host is connected.
-* **C5:** The throughput of the link between the host and the switch (in Kbps).
-* **C6:** The delay of the link between the host and the switch (in ms).
-* **C7:** The VLAN to which the host belongs to.
+* **C5:** The throughput of the link between the host and the switch.
+* **C6:** The delay of the link between the host and the switch.
+* **C7:** The maximum time a packet will be buffered before it is dropped.
+* **C8:** The VLAN to which the host belongs to.
 
 >[!NOTE]
 > Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
@@ -86,11 +87,11 @@ The following table shows an example of such a configuration file.
 
 
 ```
-C1    C2    C3   C4     C5     C6
+C1    C2    C3   C4     C5     C6      C7
 ------------------------------------------
-DCN   S1   DCN   S2   10000   1000
-DCN   S1   DCN   S3   10000   1000
-DCN   S2   DCN   S3   10000   1000
+DCN   S1   DCN   S2   10mbit   1ms    50ms
+DCN   S1   DCN   S3   10mbit   1ms    50ms
+DCN   S2   DCN   S3   10mbit   1ms    50ms
 ```
 
 Below is the description of each column:
@@ -100,8 +101,9 @@ Below is the description of each column:
 * **C2:** The name of the first switch of the link.
 * **C3:** Name of the L2 network where the second switch of the link is located.
 * **C4:** The name of the second switch of the link.
-* **C5:** The throughput of the link between the host and the switch (in Kbps).
-* **C6:** The delay of the link between the host and the switch (in ms).
+* **C5:** The throughput of the link between the host and the switch.
+* **C6:** The delay of the link between the host and the switch.
+* **C7:** The maximum time a packet will be buffered before it is dropped.
 
 >[!NOTE]
 > The names of the layer-2 networks should be identical for the two switches
