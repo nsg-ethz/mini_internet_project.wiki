@@ -1,3 +1,7 @@
+>[!IMPORTANT]
+> We are updating the VPN setup this year to make it much easier for the students to connect. The new solution will also support all common platforms.
+> The new VPN will be added once we merge the changes from this year's lecture back to the main branch later this year.
+
 # Student access with VPN
 
 Finally, you can also access the mini-Internet through a VPN. In the file [`config/l2_hosts.txt`](layer2_configuration#l2_hoststxt), the lines starting with `vpn` correspond to a L2-VPN server which will be automatically installed instead of a normal host. A L2-VPN is connected to a L2 switch (the one written in C4 of the configuration file), and every user connected to this L2-VPN will be virtually connected to that L2 switch.
