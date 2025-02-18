@@ -42,48 +42,48 @@ If you want to use your own AS-level topology with a different structure, you mu
 We now show and explain the content of this configuration file for a 12-ASes topology, generated using our `generate_connections.py` script. Each line corresponds to an inter-AS link.
 
 ```
-C1      C2      C3              C4     C5       C6              C7      C8      C9
-----------------------------------------------------------------------------------------------
-1	ZURI	Provider	3	MUNI	Customer	100000	2.5ms 	179.1.3.0/24
-1	ZURI	Provider	4	MUNI	Customer	100000	2.5ms 	179.1.4.0/24
-1	ZURI	Peer    	2	ZURI	Peer    	100000	2.5ms 	179.1.2.0/24
-1	ZURI	Peer    	80	None	Peer    	100000	2.5ms 	1,2,11,12
-1	BASE	Peer    	81	None	Peer    	100000	2.5ms 	12,14,16
-2	ZURI	Provider	3	BASE	Customer	100000	2.5ms 	179.2.3.0/24
-2	ZURI	Provider	4	BASE	Customer	100000	2.5ms 	179.2.4.0/24
-2	ZURI	Peer    	11	ZURI	Peer    	100000	2.5ms 	179.2.11.0/24
-2	ZURI	Peer    	80	None	Peer    	100000	2.5ms 	1,2,11,12
-2	BASE	Peer    	82	None	Peer    	100000	2.5ms 	11,13,15
-3	LYON	Provider	5	ZURI	Customer	100000	2.5ms 	179.3.5.0/24
-3	MILA	Provider	6	ZURI	Customer	100000	2.5ms 	179.3.6.0/24
-3	LUGA	Peer    	4	LUGA	Peer    	100000	2.5ms 	179.3.4.0/24
-3	VIEN	Peer    	81	None	Peer    	100000	2.5ms 	12,14,16
-4	LYON	Provider	5	ZURI	Customer	100000	2.5ms 	179.4.5.0/24
-4	MILA	Provider	6	ZURI	Customer	100000	2.5ms 	179.4.6.0/24
-4	VIEN	Peer    	82	None	Peer    	100000	2.5ms 	11,13,15
-5	ZURI	Peer    	6	ZURI	Peer    	100000	2.5ms 	179.5.6.0/24
-5	BASE	Peer    	81	None	Peer    	100000	2.5ms 	12,14,16
-6	BASE	Peer    	82	None	Peer    	100000	2.5ms 	11,13,15
-11	ZURI	Provider	13	MUNI	Customer	100000	2.5ms 	179.11.13.0/24
-11	ZURI	Provider	14	MUNI	Customer	100000	2.5ms 	179.11.14.0/24
-11	ZURI	Peer    	12	ZURI	Peer    	100000	2.5ms 	179.11.12.0/24
-11	ZURI	Peer    	80	None	Peer    	100000	2.5ms 	1,2,11,12
-11	BASE	Peer    	82	None	Peer    	100000	2.5ms 	2,4,6
-12	ZURI	Provider	13	BASE	Customer	100000	2.5ms 	179.12.13.0/24
-12	ZURI	Provider	14	BASE	Customer	100000	2.5ms 	179.12.14.0/24
-12	ZURI	Peer    	1	ZURI	Peer    	100000	2.5ms 	179.1.12.0/24
-12	ZURI	Peer    	80	None	Peer    	100000	2.5ms 	1,2,11,12
-12	BASE	Peer    	81	None	Peer    	100000	2.5ms 	1,3,5
-13	LYON	Provider	15	ZURI	Customer	100000	2.5ms 	179.13.15.0/24
-13	MILA	Provider	16	ZURI	Customer	100000	2.5ms 	179.13.16.0/24
-13	LUGA	Peer    	14	LUGA	Peer    	100000	2.5ms 	179.13.14.0/24
-13	VIEN	Peer    	82	None	Peer    	100000	2.5ms 	2,4,6
-14	LYON	Provider	15	ZURI	Customer	100000	2.5ms 	179.14.15.0/24
-14	MILA	Provider	16	ZURI	Customer	100000	2.5ms 	179.14.16.0/24
-14	VIEN	Peer    	81	None	Peer    	100000	2.5ms 	1,3,5
-15	ZURI	Peer    	16	ZURI	Peer    	100000	2.5ms 	179.15.16.0/24
-15	BASE	Peer    	82	None	Peer    	100000	2.5ms 	2,4,6
-16	BASE	Peer    	81	None	Peer    	100000	2.5ms 	1,3,5
+C1      C2      C3              C4     C5       C6               C7      C8      C9        C10
+---------------------------------------------------------------------------------------------------
+1	ZURI	Provider	3	BIRM	Customer	1mbit	2.5ms	50ms	179.1.3.0/24
+1	ZURI	Provider	4	BIRM	Customer	1mbit	25ms 	50ms	179.1.4.0/24
+1	ZURI	Peer    	2	ZURI	Peer    	1mbit	2.5ms	50ms	179.1.2.0/24
+1	ZURI	Peer    	80	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+1	ZURI	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	12,14,16
+2	ZURI	Provider	3	FRAN	Customer	1mbit	25ms 	50ms	179.2.3.0/24
+2	ZURI	Provider	4	FRAN	Customer	1mbit	2.5ms	50ms	179.2.4.0/24
+2	ZURI	Peer    	11	ZURI	Peer    	1mbit	2.5ms	50ms	179.2.11.0/24
+2	ZURI	Peer    	80	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+2	ZURI	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	11,13,15
+3	BARC	Provider	5	ZURI	Customer	1mbit	2.5ms	50ms	179.3.5.0/24
+3	NAPL	Provider	6	ZURI	Customer	1mbit	25ms 	50ms	179.3.6.0/24
+3	MUNI	Peer    	4	MUNI	Peer    	1mbit	2.5ms	50ms	179.3.4.0/24
+3	LYON	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	12,14,16
+4	BARC	Provider	5	ZURI	Customer	1mbit	25ms 	50ms	179.4.5.0/24
+4	NAPL	Provider	6	ZURI	Customer	1mbit	2.5ms	50ms	179.4.6.0/24
+4	LYON	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	11,13,15
+5	ZURI	Peer    	6	ZURI	Peer    	1mbit	2.5ms	50ms	179.5.6.0/24
+5	ZURI	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	1,3,12,14,16
+6	ZURI	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	2,4,11,13,15
+11	ZURI	Provider	13	BIRM	Customer	1mbit	2.5ms	50ms	179.11.13.0/24
+11	ZURI	Provider	14	BIRM	Customer	1mbit	25ms 	50ms	179.11.14.0/24
+11	ZURI	Peer    	12	ZURI	Peer    	1mbit	2.5ms	50ms	179.11.12.0/24
+11	ZURI	Peer    	80	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+11	ZURI	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	2,4,6
+12	ZURI	Provider	13	FRAN	Customer	1mbit	25ms 	50ms	179.12.13.0/24
+12	ZURI	Provider	14	FRAN	Customer	1mbit	2.5ms	50ms	179.12.14.0/24
+12	ZURI	Peer    	1	ZURI	Peer    	1mbit	2.5ms	50ms	179.1.12.0/24
+12	ZURI	Peer    	80	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+12	ZURI	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	1,3,5
+13	BARC	Provider	15	ZURI	Customer	1mbit	2.5ms	50ms	179.13.15.0/24
+13	NAPL	Provider	16	ZURI	Customer	1mbit	25ms 	50ms	179.13.16.0/24
+13	MUNI	Peer    	14	MUNI	Peer    	1mbit	2.5ms	50ms	179.13.14.0/24
+13	LYON	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	2,4,6
+14	BARC	Provider	15	ZURI	Customer	1mbit	25ms 	50ms	179.14.15.0/24
+14	NAPL	Provider	16	ZURI	Customer	1mbit	2.5ms	50ms	179.14.16.0/24
+14	LYON	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	1,3,5
+15	ZURI	Peer    	16	ZURI	Peer    	1mbit	2.5ms	50ms	179.15.16.0/24
+15	ZURI	Peer    	82	None	Peer    	1mbit	2.5ms	50ms	2,4,6,11,13
+16	ZURI	Peer    	81	None	Peer    	1mbit	2.5ms	50ms	1,3,5,12,14
 ```
 
 Below is the description of each column:
@@ -96,7 +96,8 @@ Below is the description of each column:
 * **C6:** Same as C3 but for the other end of the link.
 * **C7:** The throughput of the link.
 * **C8:** The delay of the link.
-* **C9:** Two possible cases:
+* **C9:** The maximum time a packet will be buffered before it is dropped.
+* **C10:** Two possible cases:
     - When its an AS-to-AS link: IP prefix to use for the eBGP sessions.
     - When its an AS-to-IXP link: to which _other_ ASes the IXP is allowed to advertise the prefix.
 
