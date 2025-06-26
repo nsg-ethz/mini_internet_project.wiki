@@ -45,13 +45,6 @@ sudo apt-get install openvswitch-switch
 
 For further information, see the [installation guide](http://docs.openvswitch.org/en/latest/intro/install/).
 
-#### Install OpenVPN
-
-Finally, we also need Open VPN which allows the students to connect their own devices to the mini-Internet.
-
-```
-sudo apt-get install openvpn
-```
 
 #### Install OpenSSL
 
