@@ -1,10 +1,10 @@
 # Active probing
 
 To run measurements between any two ASes, we must use a dedicated container called `MEASUREMENT`.
-After activating [port forwarding](port_forwarding), you can access the measurement container over port 2099:
+After activating [port forwarding](port_forwarding), you can access the measurement container over port 2999:
 
 ```
-ssh -p 2099 root@<your_server_domain>
+ssh -p 2999 root@<your_server_domain>
 ```
 
 You can find the password in the file `groups/ssh_measurement.txt`.
