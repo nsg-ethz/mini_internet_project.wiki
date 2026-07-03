@@ -1,5 +1,5 @@
 >[!WARNING]
-> We are currently merging updates from this year's iteration of our lecture from the `commnet-23` branch back into the main branch. While we are doing this, we are also updating the wiki to ensure that all information is consistent. Unfortunately, git wikis are separate from branches, so while these efforts are ongoing, there may be a disconnect between wiki and code. If you need to set up the mini internet right now, please contact us so we can help you use the latest code. In a few days, everything will be in sync again.
+> We are currently merging updates from this year's iteration of our lecture from the `dev` branch back into the main branch. While we are doing this, we are also updating the wiki to ensure that all information is consistent. Unfortunately, git wikis are separate from branches, so while these efforts are ongoing, there may be a disconnect between wiki and code. If you need to set up the mini internet right now, please contact us so we can help you use the latest code. In a few days, everything will be in sync again.
 
 # AS-level configuration
 
@@ -28,7 +28,7 @@ By default, we create the 12 AS topology shown below, where the four transit ASe
 It's a rather small topology, ideal for testing.
 
 <p align="center">
-<img src="images/as_level_topo.png" width="600"/>
+<img width="990" height="799" alt="image" src="https://github.com/user-attachments/assets/0e728d49-ea23-4e70-bb97-514b78699b6a" />
 </p>
 
 
@@ -44,46 +44,46 @@ We now show and explain the content of this configuration file for a 12-ASes top
 ```
 C1      C2      C3              C4     C5       C6               C7      C8      C9        C10
 ---------------------------------------------------------------------------------------------------
-1       ZURI    Provider        3       MUNI    Customer        1mbit   2.5ms   50ms    179.1.3.0/24
-1       ZURI    Provider        4       MUNI    Customer        1mbit   25ms    50ms    179.1.4.0/24
-1       ZURI    Peer            2       ZURI    Peer            1mbit   2.5ms   50ms    179.1.2.0/24
-1       ZURI    Peer            80      None    Peer            1mbit   2.5ms   50ms    1,2,11,12
-1       ZURI    Peer            81      None    Peer            1mbit   2.5ms   50ms    12,14,16
-2       ZURI    Provider        3       BASE    Customer        1mbit   25ms    50ms    179.2.3.0/24
-2       ZURI    Provider        4       BASE    Customer        1mbit   2.5ms   50ms    179.2.4.0/24
-2       ZURI    Peer            11      ZURI    Peer            1mbit   2.5ms   50ms    179.2.11.0/24
-2       ZURI    Peer            80      None    Peer            1mbit   2.5ms   50ms    1,2,11,12
-2       ZURI    Peer            82      None    Peer            1mbit   2.5ms   50ms    11,13,15
-3       LYON    Provider        5       ZURI    Customer        1mbit   2.5ms   50ms    179.3.5.0/24
-3       MILA    Provider        6       ZURI    Customer        1mbit   25ms    50ms    179.3.6.0/24
-3       LUGA    Peer            4       LUGA    Peer            1mbit   2.5ms   50ms    179.3.4.0/24
-3       VIEN    Peer            81      None    Peer            1mbit   2.5ms   50ms    12,14,16
-4       LYON    Provider        5       ZURI    Customer        1mbit   25ms    50ms    179.4.5.0/24
-4       MILA    Provider        6       ZURI    Customer        1mbit   2.5ms   50ms    179.4.6.0/24
-4       VIEN    Peer            82      None    Peer            1mbit   2.5ms   50ms    11,13,15
-5       ZURI    Peer            6       ZURI    Peer            1mbit   2.5ms   50ms    179.5.6.0/24
-5       ZURI    Peer            81      None    Peer            1mbit   2.5ms   50ms    1,3,12,14,16
-6       ZURI    Peer            82      None    Peer            1mbit   2.5ms   50ms    2,4,11,13,15
-11      ZURI    Provider        13      MUNI    Customer        1mbit   2.5ms   50ms    179.11.13.0/24
-11      ZURI    Provider        14      MUNI    Customer        1mbit   25ms    50ms    179.11.14.0/24
-11      ZURI    Peer            12      ZURI    Peer            1mbit   2.5ms   50ms    179.11.12.0/24
-11      ZURI    Peer            80      None    Peer            1mbit   2.5ms   50ms    1,2,11,12
-11      ZURI    Peer            82      None    Peer            1mbit   2.5ms   50ms    2,4,6
-12      ZURI    Provider        13      BASE    Customer        1mbit   25ms    50ms    179.12.13.0/24
-12      ZURI    Provider        14      BASE    Customer        1mbit   2.5ms   50ms    179.12.14.0/24
-12      ZURI    Peer            1       ZURI    Peer            1mbit   2.5ms   50ms    179.1.12.0/24
-12      ZURI    Peer            80      None    Peer            1mbit   2.5ms   50ms    1,2,11,12
-12      ZURI    Peer            81      None    Peer            1mbit   2.5ms   50ms    1,3,5
-13      LYON    Provider        15      ZURI    Customer        1mbit   2.5ms   50ms    179.13.15.0/24
-13      MILA    Provider        16      ZURI    Customer        1mbit   25ms    50ms    179.13.16.0/24
-13      LUGA    Peer            14      LUGA    Peer            1mbit   2.5ms   50ms    179.13.14.0/24
-13      VIEN    Peer            82      None    Peer            1mbit   2.5ms   50ms    2,4,6
-14      LYON    Provider        15      ZURI    Customer        1mbit   25ms    50ms    179.14.15.0/24
-14      MILA    Provider        16      ZURI    Customer        1mbit   2.5ms   50ms    179.14.16.0/24
-14      VIEN    Peer            81      None    Peer            1mbit   2.5ms   50ms    1,3,5
-15      ZURI    Peer            16      ZURI    Peer            1mbit   2.5ms   50ms    179.15.16.0/24
-15      ZURI    Peer            82      None    Peer            1mbit   2.5ms   50ms    2,4,6,11,13
-16      ZURI    Peer            81      None    Peer            1mbit   2.5ms   50ms    1,3,5,12,14
+1	OLTE	Provider	3	BASE	Customer	1mbit	2.5ms	50ms	179.1.3.0/24
+1	OLTE	Provider	4	BASE	Customer	1mbit	25ms 	50ms	179.1.4.0/24
+1	OLTE	Peer    	2	OLTE	Peer    	1mbit	2.5ms	50ms	179.1.2.0/24
+1	OLTE	Peer    	140	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+1	OLTE	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	12,14,16
+2	OLTE	Provider	3	ZURI	Customer	1mbit	25ms 	50ms	179.2.3.0/24
+2	OLTE	Provider	4	ZURI	Customer	1mbit	2.5ms	50ms	179.2.4.0/24
+2	OLTE	Peer    	11	OLTE	Peer    	1mbit	2.5ms	50ms	179.2.11.0/24
+2	OLTE	Peer    	140	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+2	OLTE	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	11,13,15
+3	LAUS	Provider	5	OLTE	Customer	1mbit	2.5ms	50ms	179.3.5.0/24
+3	BELL	Provider	6	OLTE	Customer	1mbit	25ms 	50ms	179.3.6.0/24
+3	BERN	Peer    	4	BERN	Peer    	1mbit	2.5ms	50ms	179.3.4.0/24
+3	CHUR	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	12,14,16
+4	LAUS	Provider	5	OLTE	Customer	1mbit	25ms 	50ms	179.4.5.0/24
+4	BELL	Provider	6	OLTE	Customer	1mbit	2.5ms	50ms	179.4.6.0/24
+4	CHUR	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	11,13,15
+5	OLTE	Peer    	6	OLTE	Peer    	1mbit	2.5ms	50ms	179.5.6.0/24
+5	OLTE	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	1,3,12,14,16
+6	OLTE	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	2,4,11,13,15
+11	OLTE	Provider	13	BASE	Customer	1mbit	2.5ms	50ms	179.11.13.0/24
+11	OLTE	Provider	14	BASE	Customer	1mbit	25ms 	50ms	179.11.14.0/24
+11	OLTE	Peer    	12	OLTE	Peer    	1mbit	2.5ms	50ms	179.11.12.0/24
+11	OLTE	Peer    	140	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+11	OLTE	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	2,4,6
+12	OLTE	Provider	13	ZURI	Customer	1mbit	25ms 	50ms	179.12.13.0/24
+12	OLTE	Provider	14	ZURI	Customer	1mbit	2.5ms	50ms	179.12.14.0/24
+12	OLTE	Peer    	1	OLTE	Peer    	1mbit	2.5ms	50ms	179.1.12.0/24
+12	OLTE	Peer    	140	None	Peer    	1mbit	2.5ms	50ms	1,2,11,12
+12	OLTE	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	1,3,5
+13	LAUS	Provider	15	OLTE	Customer	1mbit	2.5ms	50ms	179.13.15.0/24
+13	BELL	Provider	16	OLTE	Customer	1mbit	25ms 	50ms	179.13.16.0/24
+13	BERN	Peer    	14	BERN	Peer    	1mbit	2.5ms	50ms	179.13.14.0/24
+13	CHUR	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	2,4,6
+14	LAUS	Provider	15	OLTE	Customer	1mbit	25ms 	50ms	179.14.15.0/24
+14	BELL	Provider	16	OLTE	Customer	1mbit	2.5ms	50ms	179.14.16.0/24
+14	CHUR	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	1,3,5
+15	OLTE	Peer    	16	OLTE	Peer    	1mbit	2.5ms	50ms	179.15.16.0/24
+15	OLTE	Peer    	142	None	Peer    	1mbit	2.5ms	50ms	2,4,6,11,13
+16	OLTE	Peer    	141	None	Peer    	1mbit	2.5ms	50ms	1,3,5,12,14
 ```
 
 Below is the description of each column:
@@ -122,14 +122,14 @@ Below is a snippet of this configuration file.
 ``` 
 C1      C2      C3              C4      C5      C6              C7
 ------------------------------------------------------------------------------
-1	ZURI	Provider	3	MUNI	Customer	179.1.3.1/24
-3	MUNI	Customer	1	ZURI	Provider	179.1.3.3/24
-1	ZURI	Provider	4	MUNI	Customer	179.1.4.1/24
-4	MUNI	Customer	1	ZURI	Provider	179.1.4.4/24
-1	ZURI	Peer    	2	ZURI	Peer    	179.1.2.1/24
-2	ZURI	Peer    	1	ZURI	Peer    	179.1.2.2/24
-1	ZURI	Peer    	80	None	Peer    	180.80.0.1/24
-80	None	Peer    	1	ZURI	Peer    	180.80.0.80/24
+1	OLTE	Provider	3	BASE	Customer	179.1.3.1/24
+3	BASE	Customer	1	OLTE	Provider	179.1.3.3/24
+1	OLTE	Provider	4	BASE	Customer	179.1.4.1/24
+4	BASE	Customer	1	OLTE	Provider	179.1.4.4/24
+1	OLTE	Peer    	2	OLTE	Peer    	179.1.2.1/24
+2	OLTE	Peer    	1	OLTE	Peer    	179.1.2.2/24
+1	OLTE	Peer    	140	None	Peer    	180.140.0.1/24
+140	None	Peer    	1	OLTE	Peer    	180.140.0.140/24
 ```
 
 Below is the description of each column:
