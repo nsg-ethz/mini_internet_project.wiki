@@ -7,7 +7,7 @@ We describe these two configuration files and their parameters in the following 
 The default configuration files shown below build the following L3 network:
 
 <p align="center">
-<img src="images/l3-network.png" width="600"/>
+<img width="993" height="648" alt="image" src="https://github.com/user-attachments/assets/5c943524-404f-4eac-bc30-8a6ae8c82716" />
 </p>
 
 ## [`l3_routers.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l3_routers.txt)
@@ -18,14 +18,14 @@ The following table shows an example of this configuration file.
 ```
  C1     C2                         C3                          C4
 -------------------------------------------------------------------
-ZURI	DNS           L2-DCN:miniinterneteth/d_host           linux
-BASE	N/A           L2-DCN:miniinterneteth/d_host           vtysh
-GENE	N/A           L2-DCS:miniinterneteth/d_host           linux
-LUGA	N/A           routinator:miniinterneteth/d_routinator vtysh
-MUNI	N/A           host:miniinterneteth/d_host             vtysh
-LYON	MATRIX        host:miniinterneteth/d_host             vtysh
-VIEN	MATRIX_TARGET host:miniinterneteth/d_host             vtysh
-MILA	MEASUREMENT   host:miniinterneteth/d_host             vtysh
+OLTE   N/A           routinator:miniinterneteth/routinator:26 vtysh
+LUZE   MATRIX        host:miniinterneteth/host:26             vtysh
+ZURI   N/A           host:miniinterneteth/host:26             vtysh
+BASE   N/A           host:miniinterneteth/host:26             vtysh
+BERN   N/A           host:miniinterneteth/host:26             vtysh
+BELL   DNS           L2-TCS:miniinterneteth/host:26           linux
+CHUR   MATRIX_TARGET host:miniinterneteth/host:26             vtysh
+LAUS   MEASUREMENT   L2-TCW:miniinterneteth/host:26           linux
 ```
 
 Below is the description of each column:
@@ -66,20 +66,19 @@ This file lists all the links in the layer-3 topology.
 The following table shows an example of this configuration file. 
 
 ```
- C1      C2       C3     C4      C5
+ C1      C2       C3      C4     C5
 ------------------------------------
-ZURI	BASE	10mbit   5ms    50ms
-ZURI	GENE	1mbit    5ms    50ms
-ZURI    LUGA    10mbit   5ms    50ms
-ZURI	MUNI    1mbit    5ms    30ms
-ZURI    VIEN    20mbit   5ms    50ms
-BASE    GENE    1mbit    10ms   100ms
-BASE    MUNI    1mbit    5ms    50ms
-BASE    LYON    1mbit    5ms    50ms
-GENE    LUGA    1mbit    5ms    50ms
-GENE    LYON    1mbit    5ms    50ms
-LUGA    MILA    5mbit    5ms    50ms
-LUGA    VIEN    1mbit    5ms    50ms
+OLTE    ZURI     1mbit   5ms    50ms
+OLTE    LUZE     1mbit   5ms    50ms
+OLTE    BERN     1mbit   5ms    50ms
+OLTE    BASE     1mbit   5ms    50ms
+LUZE    ZURI     1mbit   5ms    50ms
+LUZE    BELL     1mbit   5ms    50ms    
+ZURI    CHUR     1mbit   5ms    50ms
+ZURI    BELL     1mbit   5ms    50ms
+ZURI    BASE     1mbit   5ms    50ms
+BASE    LAUS     1mbit   5ms    50ms
+BERN    LAUS     1mbit   5ms    50ms
 ```
 
 Below is the description of each column:
