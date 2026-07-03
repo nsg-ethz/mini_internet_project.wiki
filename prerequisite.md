@@ -1,6 +1,7 @@
 ## Prerequisites and Server Configuration
 
-We run our mini-Internet on a server with Ubuntu 24.04 and the linux kernel 6.8.0. 
+We run our mini-Internet on a server with Ubuntu 24.04 and the linux kernel 6.8.0.
+Python 3.12 is needed to run the setup and cleanup scripts. 
 To build the mini-Internet, you need sudo privileges and must install the following software on the server that hosts the mini-Internet.
 
 >[!WARNING]
