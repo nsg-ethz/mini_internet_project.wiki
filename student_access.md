@@ -13,10 +13,10 @@ ssh -p [2000+X] root@<your_server_domain>
 
 with X their corresponding AS number. The passwords of the groups are automatically generated with the openssl's rand function and are available in the file `groups/passwords.txt` (distribute the passwords to the corresponding students at the beginning of the project/lecture).
 
-Once in a proxy container, a student can use the `goto.sh` script to access a host, switch or router. For instance to jump into the host connected to the router `MIAM`, use the following command:
+Once in a proxy container, a student can use the `goto.sh` script to access a host, switch or router. For instance to jump into the host connected to the router `OLTE`, use the following command:
 
 ```
-./goto.sh MIAM host
+./goto.sh OLTE host
 ```
 
 If you want to access the router `ZURI`, write:
@@ -28,7 +28,7 @@ If you want to access the router `ZURI`, write:
 And if you want to access the switch `S1` in the L2 network `DCN`, use the following command:
 
 ```
-./goto.sh DCN S1
+./goto.sh TCW S1
 ```
 
 > The `goto.sh` script supports autocompletion.
