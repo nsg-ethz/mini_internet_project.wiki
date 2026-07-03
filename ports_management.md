@@ -10,7 +10,7 @@ Here is short summary of what you have to do.
 Open the following ports:
 ```
 2000+: for the SSH port forwarding towards the student ASes.
-2099: for the MEASUREMENT container.
+2999: for the MEASUREMENT container.
 10000+: for the VPN servers.
 443: for the web server access with HTTPS.
 80: for the web server access with HTTP.
