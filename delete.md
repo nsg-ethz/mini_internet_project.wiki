@@ -12,5 +12,5 @@ However, this script uses the configuration files as basis, thus if they have ch
 > This also includes containers, switches and ethernet pairs which do _not_ belong to the mini-Internet (e.g., your very important Docker container running experiments)!
 
 ```
-sudo ./cleanup/hard_reset.sh
+sudo ./cleanup/cleanup.sh . --hard_reset
 ```
