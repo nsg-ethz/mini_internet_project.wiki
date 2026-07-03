@@ -17,7 +17,7 @@ docker exec -it 1_ZURIrouter vtysh
 The following example shows you how to access the switch S1 in the L2 network DCN of AS3:
 
 ```
-sudo docker exec -it 3_L2_DCN_S1 bash
+sudo docker exec -it 3_L2_TCW_S1 bash
 ```
 
 Hosts and switches do not have a CLI, so once you are in the container you can directly start to configure them.
