@@ -8,7 +8,7 @@ In the following, we explain each configuration file and give an example.
 The default configuration files depicted below build the following L2 network:
 
 <p align="center">
-<img src="images/l2-network.png" width="600"/>
+<img width="964" height="541" alt="image" src="https://github.com/user-attachments/assets/9471076a-b5c9-438a-a54a-76fcda4e6756" />
 </p>
 
 >[!NOTE]
@@ -23,15 +23,14 @@ The following table shows an example of this configuration file.
 ```
 C1     C2     C3           C4          C5
 ------------------------------------------
-DCN    S1    ZURI   11:11:11:11:11:11   1
-DCN    S2    BASE   22:22:22:22:22:22   2
-DCN    S3    N/A    33:33:33:33:33:33   3
-DCS    S4    GENE   44:44:44:44:44:44   4
+TCW     S1    LAUS   11:11:11:11:11:11   1
+TCS     S2    BELL   22:22:22:22:22:22   2
+TCS     S3    N/A    33:33:33:33:33:33   3
 ```
 
 Below is the description of each column:
 
-* **C1:** Name of the layer-2 network the switch belongs to. Here DCN (resp. DCS) means Data Center North (resp. South). 
+* **C1:** Name of the layer-2 network the switch belongs to. Here, TCW (resp. TCS) means Train Control West (resp. South). 
 * **C2:** Name of the layer-2 switch.
 * **C3:** Router to which the layer-2 switch is connected to (or N/A if the switch is not connected to a router).
 * **C4:** The MAC address to use for a switch which will serve as an `ID`.
@@ -52,17 +51,12 @@ The following table shows an example of such a configuration file.
 ```
 C1                   C2         C3    C4      C5     C6      C7     C8
 -----------------------------------------------------------------------
-FIFA_1   miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    10
-UEFA_1   miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    20
-vpn_1    miniinterneteth/d_host DCN   S1    10mbit   1ms    50ms    30
-FIFA_2   miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    10
-UEFA_2   miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    20
-vpn_2    miniinterneteth/d_host DCN   S2    10mbit   1ms    50ms    30
-FIFA_3   miniinterneteth/d_host	DCN   S3    10mbit   1ms    50ms    10
-UEFA_3   miniinterneteth/d_host DCN   S3    10mbit   1ms    50ms    20
-vpn_3    miniinterneteth/d_host DCN   S3    10mbit   1ms    50ms    30
-FIFA_4   miniinterneteth/d_host DCS   S4    10mbit   1ms    50ms    10
-UEFA_4   miniinterneteth/d_host DCS   S4    10mbit   1ms    50ms    20
+A_VAUD   miniinterneteth/host:26 TCW   S1    10mbit   1ms    50ms    10
+C_VAUD   miniinterneteth/host:26 TCW   S1    10mbit   1ms    50ms    20
+A_GOTT   miniinterneteth/host:26 TCS   S2    10mbit   1ms    50ms    10
+C_GOTT   miniinterneteth/host:26 TCS   S2    10mbit   1ms    50ms    20
+A_CENE   miniinterneteth/host:26 TCS   S3    10mbit   1ms    50ms    10
+C_CENE   miniinterneteth/host:26 TCS   S3    10mbit   1ms    50ms    20
 ```
 
 Below is the description of each column:
@@ -76,10 +70,6 @@ Below is the description of each column:
 * **C7:** The maximum time a packet will be buffered before it is dropped.
 * **C8:** The VLAN to which the host belongs to.
 
->[!NOTE]
-> Observe that a host can be a VPN server, in which case its name must start with `vpn_`.
-In the example above, there are three VPNs (`vpn_1`, `vpn_2` and `vpn_3`), all in `DCN`.
-
 ## [`l2_links.txt`](https://github.com/nsg-ethz/mini_internet_project/tree/master/platform/config/l2_links.txt)
 
 The last file describes the layer-2 topologies. Each line corresponds to a link between two switches.  
@@ -89,9 +79,7 @@ The following table shows an example of such a configuration file.
 ```
 C1    C2    C3   C4     C5     C6      C7
 ------------------------------------------
-DCN   S1   DCN   S2   10mbit   1ms    50ms
-DCN   S1   DCN   S3   10mbit   1ms    50ms
-DCN   S2   DCN   S3   10mbit   1ms    50ms
+TCS   S2   TCS   S3   10mbit   1ms    50ms
 ```
 
 Below is the description of each column:
