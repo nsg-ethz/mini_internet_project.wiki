@@ -15,7 +15,6 @@
     - [Port management](ports_management)
     - [Enable port forwarding](port_forwarding)
     - [Enable RPKI](enable_rpki)
-    - [Enable MPLS](enable_mpls)
     - [Enable multicast](enable_multicast)
     - [Reserved IP prefixes](reserved_ip)
   - [Delete](delete)
