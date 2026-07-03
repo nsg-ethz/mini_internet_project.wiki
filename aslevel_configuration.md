@@ -42,7 +42,7 @@ If you want to use your own AS-level topology with a different structure, you mu
 We now show and explain the content of this configuration file for a 12-ASes topology, generated using our `generate_connections.py` script. Each line corresponds to an inter-AS link.
 
 ```
-C1      C2      C3              C4     C5       C6               C7      C8      C9        C10
+C1	 C2  	   C3		C4	 C5		   C6	      C7	  C8	 C9	       C10
 ---------------------------------------------------------------------------------------------------
 1	OLTE	Provider	3	BASE	Customer	1mbit	2.5ms	50ms	179.1.3.0/24
 1	OLTE	Provider	4	BASE	Customer	1mbit	25ms 	50ms	179.1.4.0/24
@@ -120,7 +120,7 @@ We show and explain the content of the `aslevel_links_students.txt` configuratio
 Below is a snippet of this configuration file.
 
 ``` 
-C1      C2      C3              C4      C5      C6              C7
+C1	 C2	        C3	    C4	 C5	      C6	        C7
 ------------------------------------------------------------------------------
 1	OLTE	Provider	3	BASE	Customer	179.1.3.1/24
 3	BASE	Customer	1	OLTE	Provider	179.1.3.3/24
