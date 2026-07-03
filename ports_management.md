@@ -41,11 +41,7 @@ automatically opens these ports using `ufw`.
 Students can also access the mini-Internet using VPN servers that are running within the mini-Internet.
 To do that, one port per VPN server must be opened.
 
-You can find the ports of the VPN servers by looking at their configuration files, which are 
-available in the `groups` directory (after the mini-Internet is running). For instance, for group X and the VPN server Y, the port
-is indicated in the file `groups/gX/vpn/vpn_Y/server.conf`. 
-Basically, the scheme that we follow to allocate the ports for the VPN servers is the following:
-We start at port 10000 and iterate over all the groups and VPN servers. In every iteration we increment the port number by one.
+You can find the ports of the VPN using the following formula: `listen_port = 10000 + group_no + 1000 * router_id`
 
 ## Ports for the Website
 
