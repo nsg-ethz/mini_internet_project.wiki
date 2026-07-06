@@ -12,7 +12,8 @@ allocating a prefix to a group while it is already used elsewhere in the mini-In
 * **158.0.0.0/8:** reserved for the links between the SSH containers and the other containers.
 
 With the default parameters, you should thus not have AS179, AS180, AS198, AS157 or AS158 in the topology.
-Aside from that, do not use AS99 as port 99 is used for [active probing](active_probing).
+
+**Before 2026 Version:** Aside from that, do not use AS99 as port 99 is used for [active probing](active_probing).
 
 
 ## Modifying the reserved prefixes
