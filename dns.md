@@ -1,6 +1,6 @@
 # DNS
 
-The `DNS` container, connected to every AS and only accessibly by the instructors, runs a bind9 DNS server. In the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file, we can see that the DNS container is connected to every `ZURI` router. The DNS server has the IP address `198.0.0.100/24` and as soon as the students have configured intra-domain routing and have advertised this subnet into OSPF, they should be able to reach the DNS server and use it.
+The `DNS` container, connected to every AS and only accessibly by the instructors, runs a bind9 DNS server. In the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file, we can see that the DNS container is connected to every `BELL` router. The DNS server has the IP address `198.0.0.100/24` and as soon as the students have configured intra-domain routing and have advertised this subnet into OSPF, they should be able to reach the DNS server and use it.
 
 For instance, a `traceroute` from LYON-host to VIEN-host returns the following output:
 
