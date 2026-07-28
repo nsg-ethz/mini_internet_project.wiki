@@ -47,5 +47,5 @@ You can find the ports of the VPN using the following formula: `listen_port = 10
 
 When the mini-Internet starts, it runs two webservers: the main one and one for krill.
 However, we use a proxy container to access these two servers from outside.
-The proxy listens on ports `443` and `80` for HTTPS and HTTP connections respectively, that it then forwards to the main webserver using port `8080` and HTTP.
+The proxy listens on ports `443` and `80` for HTTPS and HTTP connections respectively, that it then forwards to the main webserver using port `8000` and HTTP.
 The proxy also listens on port `3000` for HTTPS connections that it then forwards to the krill webserver using port `3080` and HTTP.
