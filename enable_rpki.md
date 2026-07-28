@@ -18,7 +18,7 @@ Note that this is the default configuration.
 
 To activate the CA, we need configure one host within the mini-Internet to be the Krill host.
 To do that configure it in the `l3_routers.txt` file by setting the value in C3 before the colon to `krill`.
-For instance, in the default configuration that we provide, the host connected to the router `ZURI` in AS1 hosts krill.
+For instance, in the default configuration that we provide, the host connected to the router `OLTE` in AS1 hosts krill.
 
 >[!CAUTION]
 > For now, the implementation allows only one CA within the mini-Internet. We ensure this by using different `l3_routers.txt`, 
@@ -32,7 +32,7 @@ RPKI Validators are needed to fetch Route Origin Authorizations (ROAs) from the 
 As the CA, the validators can run in the hosts of the mini-Internet. This is configurable in the `l3_routers.txt` configuration file, 
 using the keyword `routinator` for the value in C3 before the colon. 
 
-In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `LUGA`.
+In the default configuration files, there is one validator in each AS. In the transit ASes, they run in the hosts connected to `OLTE`.
 As for the CA, everything comes preconfigured: the validator listens on port 3323 for new connections with the routers.
 
 >[!NOTE]
