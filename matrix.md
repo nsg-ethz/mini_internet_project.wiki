@@ -15,8 +15,7 @@ We determine the validity of a path by looking at all the possible paths and not
 
 ## Turn on the connectivity matrix
 
-By default, the matrix does not run. This is the default behavior because the matrix requires sending regular pings which might 
-increase the load on the server.
+The matrix is enabled by default.
 
 The pings used by the matrix are sent from a `MATRIX` container that is connected to every AS. the [`l3_routers.txt`](layer3_configuration#l3_routerstxt) configuration file indicates
 to which router in every group this container is connected to.
@@ -26,19 +25,20 @@ Only the instructor can access the MATRIX container directly from the server wit
 docker exec -it MATRIX bash
 ```
 
-By default, the scripts start and then pause the matrix container to avoid overhead. To start the pings, run:
-
-```
-docker container unpause MATRIX
-```
-
-and similarly, run
+To pause the pings, run:
 
 ```
 docker container pause MATRIX
 ```
 
-to pause it again.
+and similarly to enable the ping again run
+
+
+```
+docker container unpause MATRIX
+```
+
+
 
 >[!TIP]
 > Do **not** stop or remove the Matrix container, as this can complicate restarting it. We recommend only using `pause`.
