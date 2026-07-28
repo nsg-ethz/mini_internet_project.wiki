@@ -31,7 +31,7 @@ LAUS   MEASUREMENT   L2-TCW:miniinterneteth/host:26           linux
 Below is the description of each column:
 
 * **C1:** Name of the router.
-* **C2:** Service associated to the router. Only one service can be associated to a given router. The different options are listed below.
+* **C2:** Service associated to the router. Multiple services can be associated to a given router, see [here](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/config/l3_routers_krill.txt). The different options are listed below.
 * **C3:** Information about the host or layer-2 network connected to the corresponding router. The different options are listed below.
 * **C4:** Indicate wether the students can access the router container with bash or can only access the CLI, see below.
 
