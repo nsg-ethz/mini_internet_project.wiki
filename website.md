@@ -11,7 +11,7 @@ We now explain how to configure the mini-Internet webserver.
 
 ## Configure the website
 
-The configuration must be done in the `setup/website_setup.sh` script.
+The configuration must be done in the `config/variables.sh` script.
 You must fill in the hostname and give an email to enable HTTPS. This information is then used to automatically obtain a certificate using LetsEncrypt (done by the `PROXY` container). In case HTTP is enough your you, just keep these variables empty.
 
 You can also configure the ports used by the webserver setup or just use the default ones.
