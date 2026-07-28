@@ -9,7 +9,7 @@ config/
 ├── aslevel_links.txt            [inter-AS links and policies] 
 ├── aslevel_links_students.txt   [inter-AS links for students] 
 └── AS_config.txt                [per-AS topology & config]
-    ├── l3_router.txt            [L3 internal topology]
+    ├── l3_routers.txt           [L3 internal topology]
     ├── l3_links.txt             [L3 internal topology]
     ├── l2_switches.txt           ^
     ├── l2_hosts.txt              |   [L2 topology]
