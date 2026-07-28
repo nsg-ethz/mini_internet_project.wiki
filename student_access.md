@@ -25,7 +25,7 @@ If you want to access the router `ZURI`, write:
 ./goto.sh ZURI router
 ```
 
-And if you want to access the switch `S1` in the L2 network `DCN`, use the following command:
+And if you want to access the switch `S1` in the L2 network `TCW`, use the following command:
 
 ```
 ./goto.sh TCW S1
