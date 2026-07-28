@@ -18,7 +18,7 @@ By default, sudo probes all interfaces for their IP addresses to enable IP-based
 
 >[!NOTE]  
 >We allocate two cores to the docker containers, thus the server hosting the mini-Internet needs at least two cores.
->If you want to try it out with one core, you will have to update the [`container_setup.sh`](https://github.com/nsg->ethz/mini_internet_project/blob/master/platform/setup/container_setup.sh) script and allocate one core only to every docker container.
+>If you want to try it out with one core, you will have to update the [`container_setup.py`](https://github.com/nsg-ethz/mini_internet_project/blob/master/platform/setup/container_setup.py) script and allocate one core only to every docker container.
 
 #### Install the Docker Engine
 
