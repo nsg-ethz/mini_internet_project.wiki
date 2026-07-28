@@ -14,7 +14,7 @@ If you are in the router container, run `vtysh` to access the CLI of that router
 docker exec -it 1_ZURIrouter vtysh
 ```
 
-The following example shows you how to access the switch S1 in the L2 network DCN of AS3:
+The following example shows you how to access the switch S1 in the L2 network TCW of AS3:
 
 ```
 sudo docker exec -it 3_L2_TCW_S1 bash
