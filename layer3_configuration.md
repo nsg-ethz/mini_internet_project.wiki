@@ -54,8 +54,7 @@ _After_ the colon, you must indicate the docker image to use for the host that i
 You can thus plug-in any docker images you want for hosts in the mini-Internet (e.g., an image with a webserver or a VLC client).
 
 **vtysh or linux in C4:**\
-`vtysh` means the students can only access the CLI of the router
-whereas anything else means the students can access the router container using bash
+`vtysh` means the students can only access the CLI of the router, whereas `linux` means the students can access the router container using bash
 (via the `goto.sh` script, using the keyword `container` instead of `router`).
 This is used to answer questions that require linux commands (such as configuring 6in4 tunnels).
 
