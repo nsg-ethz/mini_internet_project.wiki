@@ -1,6 +1,6 @@
 # Delete the mini-Internet
 
-The are two ways to delete the mini-Internet. First, you can delete all the virtual ethernet pairs, docker containers, OVS switches and OpenVPN processes used in the mini-Internet (as well as the created `groups` folder) with the following command:
+The are two ways to delete the mini-Internet. First, you can delete all the virtual ethernet pairs, docker containers, OVS switches and WireGuard interfaces used in the mini-Internet (as well as the created `groups` folder) with the following command:
 
 ```
 sudo ./cleanup/cleanup.sh .
