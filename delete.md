@@ -6,7 +6,7 @@ The are two ways to delete the mini-Internet. First, you can delete all the virt
 sudo ./cleanup/cleanup.sh .
 ```
 
-However, this script uses the configuration files as basis, thus if they have changed since the time the mini-Internet was built, or if the mini-Internet did not set up properly, some parts might not be deleted. That could be problematic if you try to start a new mini-Internet afterwards. We thus also provide a script that simply deletes **all** the ethernet pairs, containers, switches and OpenVPN processes.
+However, this script uses the configuration files as basis, thus if they have changed since the time the mini-Internet was built, or if the mini-Internet did not set up properly, some parts might not be deleted. That could be problematic if you try to start a new mini-Internet afterwards. We thus also provide a script that simply deletes **all** the Ethernet pairs, containers, switches and WireGuard interfaces.
 
 >[!CAUTION]
 > This also includes containers, switches and ethernet pairs which do _not_ belong to the mini-Internet (e.g., your very important Docker container running experiments)!
